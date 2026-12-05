@@ -6,7 +6,7 @@
 // titulo, resumo -> textos do card
 // fonte          -> de onde veio a notícia
 // data           -> "AAAA-MM-DD" (ou null para não mostrar data)
-// regiao         -> usada só para a cor da capa enquanto não há imagem
+// regiao         -> região da notícia (a capa provisória é neutra até haver imagem)
 // imagem         -> endereço da imagem de capa (ou null: usa a cor da região)
 // url            -> link da notícia (ou null: o card não vira link)
 //

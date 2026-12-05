@@ -96,12 +96,6 @@
         if (uf && estadosBrasil[uf]) selecionar(uf);
     });
 
-    // barra de recomendados minimizada: o mapa sobe e aproveita o espaço (evento "barra:mudou", busca.js)
-    document.addEventListener('barra:mudou', (e) => {
-        const minimizada = e.detail.minimizada;
-        // (os recomendados agora são um painel suspenso: o mapa não precisa mais se mexer)
-    });
-
     window.BP.recomendados = {
         itens: () => itens,
         rotulo,

@@ -4,34 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AVA — Acervo Verde Amarelo</title>
+    <title>Prismo — PAB, Projeto Acervo Brasileiro</title>
     <link href="./dist/output.css" rel="stylesheet">
     <link href="./dist/tema.css" rel="stylesheet">
-    <style>
-        /* Faz o SVG se ajustar perfeitamente ao tamanho da div #mapa */
-        #mapa svg {
-            width: 100%;
-            height: 100%;
-            display: block;
-        }
-
-        #mapa svg path {
-            cursor: pointer;
-            transition: filter 0.2s ease, stroke-width 0.2s ease;
-        }
-
-        #mapa svg path:hover {
-            filter: brightness(0.85);
-            stroke: #000000;
-            stroke-width: 1.5px;
-        }
-
-        #mapa svg path.selecionado {
-            filter: brightness(0.75);
-            stroke: #000000;
-            stroke-width: 2.5px;
-        }
-    </style>
 </head>
 
 <body class="relative min-h-screen">
@@ -51,7 +26,6 @@
             <div id="busca-area" class="busca-area h-40 hidden">
                 <div id="busca-blocos-caixa" class="relative min-w-0 flex-1">
                     <div id="busca-blocos" aria-live="polite" class="h-full rounded-2xl bg-white p-2.5 text-stone-900 shadow-xl"></div>
-                    <button type="button" id="busca-minimizar" aria-expanded="true" aria-label="Ocultar recomendados" class="busca-min-oculto"><span id="busca-min-seta"></span></button>
                 </div>
                 <div id="busca-sugestoes" role="listbox" aria-label="Sugestões" class="hidden w-[38%] shrink-0 overflow-y-auto rounded-2xl bg-white p-1.5 text-stone-900 shadow-xl"></div>
             </div>
@@ -72,10 +46,9 @@
     <section class="hero hero--espelhado" id="inicio" aria-label="Apresentação">
         <div class="hero-foto" role="presentation"></div>
         <div class="hero-conteudo">
-            <h1 class="font-among">PrisMo</h1>
+            <h1 class="font-among">Prismo</h1>
             <div class="hero-texto">
                 <p class="hero-sub">Projeto Acervo Brasileiro</p>
-                <hr class="hero-divisor">
                 <p class="hero-frase">Explore, descubra e libere a criatividade</p>
             </div>
         </div>
@@ -94,7 +67,7 @@
         </div>
         <div id="noticias"></div>
         <div id="sites"></div>
-        <footer class="rodape">AVA — Acervo Verde Amarelo · versão beta.</footer>
+        <footer class="rodape">Prismo — PAB, Projeto Acervo Brasileiro · versão beta.</footer>
     </main>
     <!-- modal: biblioteca / salvos (cobre o container e a coluna da direita) -->
     <div id="modal-overlay" class="hidden fixed top-20 left-70 right-0 bottom-0 z-5 p-3 bg-black/65">
@@ -111,7 +84,6 @@
         </div>
     </div>
     <!--  -->
-    <script src="java/script.js"></script>
     <script src="java/configb.js"></script>
     <script src="java/sumario.js"></script>
     <script src="java/mapa.js"></script>

@@ -32,8 +32,7 @@ const estadosBrasil = {
 // ============================================================
 // Cores das regiões — UM lugar só para o site todo
 // ============================================================
-// Mude aqui e vale para o mapa, as capas provisórias, o disco do player, os blocos...
-// (cores de teste por enquanto: são as mesmas do slide)
+// Mude aqui e vale para o mapa (hover), o disco do player, o cartão do estado, os blocos...
 const CORES_REGIAO = {
     "Norte": "#00A859",
     "Nordeste": "#FFC20E",

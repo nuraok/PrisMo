@@ -1,5 +1,5 @@
 // ============================================================
-// player.js — modal de áudio (canto inferior direito, sempre visível)
+// player.js — modal de áudio (canto inferior direito; só existe com áudio na lista e some perto do banner — ver tema.css)
 //
 // Toca a "lista de áudio" (window.BP.listaAudio), que é alimentada pelo botão
 // "Adicionar à lista de áudio" do visualizador. Continua tocando enquanto a
