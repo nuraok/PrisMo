@@ -49,10 +49,12 @@ const CORES_REGIAO = {
 const COR_NACIONAL = "#9CA3AF";
 
 // capa provisória (enquanto não há foto): neutra, para não poluir
-const COR_PROVISORIA = "#E9ECF6";
+const COR_PROVISORIA = "var(--capa)";   // variável de CSS: muda com o tema (tema.css)
 
 // tons de branco/cinza do mapa em repouso (a cor real só aparece no hover)
 const TONS_MAPA = { "Norte": "#EDEDEA", "Nordeste": "#D9D9D5", "Centro-Oeste": "#F7F7F5", "Sudeste": "#CDCDC8", "Sul": "#E3E3DF" };
+
+const TONS_MAPA_ESCURO = { "Norte": "#3a3632", "Nordeste": "#4b4540", "Centro-Oeste": "#2f2b28", "Sudeste": "#5a534c", "Sul": "#423d38" };
 
 // pinta cada estado do mapa com a cor da sua região (chame de novo depois de mudar as cores)
 function pintarMapa() {
@@ -61,6 +63,7 @@ function pintarMapa() {
         const estado = classe && estadosBrasil[classe.slice(-2)];
         if (estado && CORES_REGIAO[estado.regiao]) {
             caminho.style.setProperty('--tom', TONS_MAPA[estado.regiao]);
+            caminho.style.setProperty('--tom-escuro', TONS_MAPA_ESCURO[estado.regiao]);
             caminho.style.setProperty('--cor-real', CORES_REGIAO[estado.regiao]);
         }
     });

@@ -3,6 +3,7 @@
 //   --q  (0 a 1)  quanto o banner já sumiu (texto e foto ficam transparentes; nada se mexe)
 //   --p  (0 a 1)  header virando vidro — só começa depois que o banner sumiu por completo
 //   --qp (0 a 1)  opacidade do player de áudio: o oposto do banner (some perto do topo)
+//   --qt (0 a 1)  cor do texto do header (branco sobre a foto → cor do tema); vale 1 com a biblioteca aberta
 //   <html data-banner="1"> ainda no banner (a busca do header fica escondida)
 //   <html data-hero="1">   player escondido      <html data-trava="1"> rolagem da página travada
 //   Também: clique no nome (logo) volta ao banner; seções entram com fade ao aparecer.
@@ -25,6 +26,7 @@
         raiz.style.setProperty('--q', q.toFixed(3));
         raiz.style.setProperty('--p', p.toFixed(3));
         raiz.style.setProperty('--qp', qp.toFixed(3));
+        raiz.style.setProperty('--qt', qp.toFixed(3));                   // (mesma regra do player)
         raiz.dataset.banner = p < 0.35 ? '1' : '0';
         raiz.dataset.hero = qp < 0.2 ? '1' : '0';
         raiz.dataset.trava = modalAberto || visualizadorAberto() ? '1' : '0';

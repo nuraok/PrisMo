@@ -10,7 +10,7 @@
 // estado      -> sigla do estado (AM, PE, RJ...), usada ao clicar no mapa; null se não for de um estado
 // categorias  -> uma ou mais categorias, escritas como CAT.nome (veja a lista logo abaixo)
 // midia.capa  -> imagem de prévia (sempre aparece no card). Se for null,
-//                o card usa uma capa neutra provisória (COR_PROVISORIA, em mapa.js).
+//                o card usa a cor da região como capa provisória.
 // midia.src   -> o conteúdo em si (arquivo ou link da foto/vídeo/áudio)
 // midia.audio / midia.video -> faixas separadas, só se precisar
 // proporcao   -> só vale enquanto não há capa real (dá altura variável no mosaico)
@@ -336,18 +336,6 @@ const conteudos = [
         midia: { capa: null, src: null, audio: null, video: null },
         descricao: "Competições com modalidades tradicionais de vários povos, como a corrida de toras, praticada pelos Xavante."
     },
-    {
-        id: "guibra-obmep",
-        titulo: "Guilherme Henrique Braga Carvalho",
-        tipo: "foto",
-        regiao: "suldeste",
-        estado: "SP",
-        categorias: [CAT.pessoas],
-        proporcao: null,
-        midia: { capa: "./assets/imgs/guibra.png", src: "./assets/imgs/guibracont.jpeg", audio: null, video: null },
-        descricao: "Guilherme Henrique Braga Carvalho é um estudante destaque da rede municipal de ensino de Caraguatatuba (SP), pela EMEF Prof.ª Maria Aparecida de Carvalho. Reconhecido pelo seu excelente desempenho acadêmico em matemática, conquistou medalha de ouro na 18ª Olimpíada Brasileira de Matemática das Escolas Públicas (OBMEP) e voltou a figurar entre os premiados nacionais na 20ª edição da competição."
-    },
-
     {
         id: "roda-de-capoeira",
         titulo: "Roda de capoeira",
