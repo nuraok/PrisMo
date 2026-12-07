@@ -69,7 +69,8 @@
     function capaHTML(item, quadrada) {
         if (item.midia && item.midia.capa) {
             const cls = quadrada ? 'absolute inset-0 size-full object-cover' : 'block w-full h-auto';
-            return `<img class="${cls}" src="${esc(item.midia.capa)}" alt="${esc(item.titulo)}" loading="lazy">`;
+            return `<img class="${cls}" src="${esc(item.midia.capa)}" alt="${esc(item.titulo)}" loading="lazy"
+                onerror="this.onerror=null;var d=document.createElement('div');d.className=this.className;d.style.cssText='background:var(--capa);aspect-ratio:1/1';this.replaceWith(d)">`;
         }
         const cor = COR_PROVISORIA;
         if (quadrada) {
