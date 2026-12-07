@@ -1,0 +1,1848 @@
+{
+ "chico-buarque": {
+  "titulo": "Chico Buarque"
+ },
+ "sepultura": {
+  "titulo": "Sepultura",
+  "wp": "Sepultura"
+ },
+ "engenheiros-do-hawaii": {
+  "titulo": "Engenheiros do Hawaii"
+ },
+ "legiao-urbana": {
+  "titulo": "Legião Urbana"
+ },
+ "elba-ramalho": {
+  "titulo": "Elba Ramalho"
+ },
+ "ze-ramalho": {
+  "titulo": "Zé Ramalho"
+ },
+ "chitaozinho-xororo": {
+  "titulo": "Chitãozinho & Xororó"
+ },
+ "milionario-jose-rico": {
+  "titulo": "Milionário & José Rico",
+  "q": "Milionário e José Rico"
+ },
+ "maria-bethania": {
+  "titulo": "Maria Bethânia"
+ },
+ "anavitoria": {
+  "titulo": "Anavitória",
+  "wp": "Anavitória"
+ },
+ "lenine": {
+  "titulo": "Lenine"
+ },
+ "jao": {
+  "titulo": "Jão",
+  "wp": "Jão (cantor)"
+ },
+ "raul-seixas": {
+  "titulo": "Raul Seixas"
+ },
+ "skank": {
+  "titulo": "Skank"
+ },
+ "racionais-mc-s": {
+  "titulo": "Racionais MC's"
+ },
+ "emicida": {
+  "titulo": "Emicida"
+ },
+ "sabotage": {
+  "titulo": "Sabotage"
+ },
+ "trilha-sonora-do-gueto": {
+  "titulo": "Trilha Sonora do Gueto"
+ },
+ "dexter": {
+  "titulo": "Dexter"
+ },
+ "bk": {
+  "titulo": "BK'",
+  "q": "BK rapper Rio de Janeiro"
+ },
+ "l7nnon": {
+  "titulo": "L7NNON"
+ },
+ "mc-hariel": {
+  "titulo": "MC Hariel",
+  "q": "MC Hariel"
+ },
+ "marcelo-d2": {
+  "titulo": "Marcelo D2"
+ },
+ "criolo": {
+  "titulo": "Criolo"
+ },
+ "veigh": {
+  "titulo": "Veigh",
+  "q": "Veigh rapper"
+ },
+ "baco-exu-do-blues": {
+  "titulo": "Baco Exu do Blues"
+ },
+ "titas": {
+  "titulo": "Titãs"
+ },
+ "nando-reis": {
+  "titulo": "Nando Reis"
+ },
+ "marisa-monte": {
+  "titulo": "Marisa Monte"
+ },
+ "marina-sena": {
+  "titulo": "Marina Sena",
+  "q": "Marina Sena"
+ },
+ "djonga": {
+  "titulo": "Djonga"
+ },
+ "fbc": {
+  "titulo": "FBC",
+  "q": "FBC rapper"
+ },
+ "ira": {
+  "titulo": "Ira!",
+  "wp": "Ira!"
+ },
+ "charlie-brown-jr": {
+  "titulo": "Charlie Brown Jr."
+ },
+ "rpm": {
+  "titulo": "RPM"
+ },
+ "o-rappa": {
+  "titulo": "O Rappa"
+ },
+ "raimundos": {
+  "titulo": "Raimundos"
+ },
+ "mamonas-assassinas": {
+  "titulo": "Mamonas Assassinas"
+ },
+ "cpm-22": {
+  "titulo": "CPM 22"
+ },
+ "ney-matogrosso": {
+  "titulo": "Ney Matogrosso"
+ },
+ "pitty": {
+  "titulo": "Pitty"
+ },
+ "gilberto-gil": {
+  "titulo": "Gilberto Gil"
+ },
+ "tribalistas": {
+  "titulo": "Tribalistas"
+ },
+ "rubel": {
+  "titulo": "Rubel",
+  "q": "Rubel cantor"
+ },
+ "djavan": {
+  "titulo": "Djavan"
+ },
+ "cassia-eller": {
+  "titulo": "Cássia Eller"
+ },
+ "adriana-calcanhotto": {
+  "titulo": "Adriana Calcanhotto"
+ },
+ "tom-jobim": {
+  "titulo": "Tom Jobim"
+ },
+ "belchior": {
+  "titulo": "Belchior"
+ },
+ "tim-maia": {
+  "titulo": "Tim Maia"
+ },
+ "tiao-carreiro": {
+  "titulo": "Tião Carreiro",
+  "wp": "Tião Carreiro"
+ },
+ "tonico-tinoco": {
+  "titulo": "Tonico & Tinoco",
+  "wp": "Tonico e Tinoco"
+ },
+ "liu-leu": {
+  "titulo": "Liu & Léu",
+  "q": "Liu e Léu dupla sertaneja"
+ },
+ "chrystian-ralf": {
+  "titulo": "Chrystian & Ralf",
+  "q": "Chrystian e Ralf"
+ },
+ "martinho-da-vila": {
+  "titulo": "Martinho da Vila"
+ },
+ "zeca-pagodinho": {
+  "titulo": "Zeca Pagodinho"
+ },
+ "ferrugem": {
+  "titulo": "Ferrugem",
+  "q": "Ferrugem cantor"
+ },
+ "raca-negra": {
+  "titulo": "Raça Negra"
+ },
+ "exaltasamba": {
+  "titulo": "Exaltasamba"
+ },
+ "diogo-nogueira": {
+  "titulo": "Diogo Nogueira"
+ },
+ "belo": {
+  "titulo": "Belo"
+ },
+ "alexandre-pires": {
+  "titulo": "Alexandre Pires"
+ },
+ "capital-inicial": {
+  "titulo": "Capital Inicial"
+ },
+ "sorriso-maroto": {
+  "titulo": "Sorriso Maroto"
+ },
+ "mc-ig": {
+  "titulo": "MC IG",
+  "q": "MC IG"
+ },
+ "mc-livinho": {
+  "titulo": "MC Livinho",
+  "q": "MC Livinho"
+ },
+ "claudinho-buchecha": {
+  "titulo": "Claudinho & Buchecha"
+ },
+ "milton-nascimento": {
+  "titulo": "Milton Nascimento"
+ },
+ "lo-borges": {
+  "titulo": "Lô Borges"
+ },
+ "jorge-ben-jor": {
+  "titulo": "Jorge Ben Jor"
+ },
+ "toquinho": {
+  "titulo": "Toquinho"
+ },
+ "vinicius-de-moraes": {
+  "titulo": "Vinícius de Moraes"
+ },
+ "luiz-gonzaga": {
+  "titulo": "Luiz Gonzaga"
+ },
+ "quinteto-violado": {
+  "titulo": "Quinteto Violado"
+ },
+ "elis-regina": {
+  "titulo": "Elis Regina"
+ },
+ "alcione": {
+  "titulo": "Alcione"
+ },
+ "gonzaguinha": {
+  "titulo": "Gonzaguinha"
+ },
+ "rita-lee": {
+  "titulo": "Rita Lee"
+ },
+ "gal-costa": {
+  "titulo": "Gal Costa"
+ },
+ "os-paralamas-do-sucesso": {
+  "titulo": "Os Paralamas do Sucesso",
+  "wp": "Os Paralamas do Sucesso"
+ },
+ "dona-onete": {
+  "titulo": "Dona Onete"
+ },
+ "pinduca": {
+  "titulo": "Pinduca"
+ },
+ "gaby-amarantos": {
+  "titulo": "Gaby Amarantos"
+ },
+ "banda-calypso": {
+  "titulo": "Banda Calypso"
+ },
+ "fafa-de-belem": {
+  "titulo": "Fafá de Belém"
+ },
+ "mestre-vieira": {
+  "titulo": "Mestre Vieira",
+  "q": "Mestre Vieira guitarrada"
+ },
+ "zeca-baleiro": {
+  "titulo": "Zeca Baleiro"
+ },
+ "tribo-de-jah": {
+  "titulo": "Tribo de Jah"
+ },
+ "dominguinhos": {
+  "titulo": "Dominguinhos"
+ },
+ "alceu-valenca": {
+  "titulo": "Alceu Valença"
+ },
+ "chico-science-nacao-zumbi": {
+  "titulo": "Chico Science & Nação Zumbi",
+  "wp": "Chico Science"
+ },
+ "jackson-do-pandeiro": {
+  "titulo": "Jackson do Pandeiro"
+ },
+ "caetano-veloso": {
+  "titulo": "Caetano Veloso"
+ },
+ "ivete-sangalo": {
+  "titulo": "Ivete Sangalo"
+ },
+ "olodum": {
+  "titulo": "Olodum"
+ },
+ "ile-aiye": {
+  "titulo": "Ilê Aiyê"
+ },
+ "dorival-caymmi": {
+  "titulo": "Dorival Caymmi"
+ },
+ "fagner": {
+  "titulo": "Fagner"
+ },
+ "mastruz-com-leite": {
+  "titulo": "Mastruz com Leite"
+ },
+ "wesley-safadao": {
+  "titulo": "Wesley Safadão",
+  "q": "Wesley Safadão"
+ },
+ "clara-nunes": {
+  "titulo": "Clara Nunes"
+ },
+ "cartola": {
+  "titulo": "Cartola"
+ },
+ "paulinho-da-viola": {
+  "titulo": "Paulinho da Viola"
+ },
+ "cazuza": {
+  "titulo": "Cazuza"
+ },
+ "lulu-santos": {
+  "titulo": "Lulu Santos"
+ },
+ "roberto-carlos": {
+  "titulo": "Roberto Carlos"
+ },
+ "adoniran-barbosa": {
+  "titulo": "Adoniran Barbosa"
+ },
+ "os-mutantes": {
+  "titulo": "Os Mutantes"
+ },
+ "pato-fu": {
+  "titulo": "Pato Fu"
+ },
+ "teixeirinha": {
+  "titulo": "Teixeirinha",
+  "wp": "Teixeirinha"
+ },
+ "nenhum-de-nos": {
+  "titulo": "Nenhum de Nós"
+ },
+ "vitor-ramil": {
+  "titulo": "Vitor Ramil"
+ },
+ "almir-sater": {
+  "titulo": "Almir Sater"
+ },
+ "marilia-mendonca": {
+  "titulo": "Marília Mendonça"
+ },
+ "leandro-leonardo": {
+  "titulo": "Leandro & Leonardo",
+  "wp": "Leandro & Leonardo"
+ },
+ "zeze-di-camargo-luciano": {
+  "titulo": "Zezé Di Camargo & Luciano",
+  "wp": "Zezé Di Camargo & Luciano"
+ },
+ "vanessa-da-mata": {
+  "titulo": "Vanessa da Mata"
+ },
+ "natiruts": {
+  "titulo": "Natiruts"
+ },
+ "inezita-barroso": {
+  "titulo": "Inezita Barroso"
+ },
+ "joao-gilberto": {
+  "titulo": "João Gilberto"
+ },
+ "rincon-sapiencia": {
+  "titulo": "Rincon Sapiência"
+ },
+ "cidade-negra": {
+  "titulo": "Cidade Negra"
+ },
+ "planet-hemp": {
+  "titulo": "Planet Hemp"
+ },
+ "tacaca": {
+  "titulo": "Tacacá"
+ },
+ "pato-no-tucupi": {
+  "titulo": "Pato no tucupi"
+ },
+ "manicoba": {
+  "titulo": "Maniçoba"
+ },
+ "acai-com-peixe-e-farinha": {
+  "titulo": "Açaí com peixe e farinha",
+  "wp": "Açaí"
+ },
+ "tucupi": {
+  "titulo": "Tucupi"
+ },
+ "jambu": {
+  "titulo": "Jambu",
+  "wp": "Acmella oleracea"
+ },
+ "cupuacu": {
+  "titulo": "Cupuaçu"
+ },
+ "castanha-do-brasil": {
+  "titulo": "Castanha-do-brasil",
+  "wp": "Castanha-do-brasil"
+ },
+ "pirarucu-de-casaca": {
+  "titulo": "Pirarucu de casaca",
+  "wp": "Pirarucu"
+ },
+ "tambaqui-na-brasa": {
+  "titulo": "Tambaqui na brasa",
+  "wp": "Tambaqui"
+ },
+ "x-caboquinho": {
+  "titulo": "X-caboquinho",
+  "q": "X-caboquinho Manaus"
+ },
+ "jaraqui-frito": {
+  "titulo": "Jaraqui frito",
+  "wp": "Jaraqui"
+ },
+ "caldo-de-piranha": {
+  "titulo": "Caldo de piranha",
+  "wp": "Piranha"
+ },
+ "damorida": {
+  "titulo": "Damorida",
+  "q": "damorida Roraima"
+ },
+ "caxiri": {
+  "titulo": "Caxiri"
+ },
+ "beiju": {
+  "titulo": "Beiju",
+  "wp": "Beiju"
+ },
+ "chambari": {
+  "titulo": "Chambari",
+  "q": "chambari Tocantins"
+ },
+ "peixe-assado-na-folha-de-bananeira": {
+  "titulo": "Peixe assado na folha de bananeira",
+  "q": "peixe assado folha de bananeira"
+ },
+ "doce-de-buriti": {
+  "titulo": "Doce de buriti",
+  "wp": "Mauritia flexuosa"
+ },
+ "guarana-de-maues": {
+  "titulo": "Guaraná de Maués",
+  "wp": "Guaraná"
+ },
+ "acaraje": {
+  "titulo": "Acarajé"
+ },
+ "vatapa": {
+  "titulo": "Vatapá"
+ },
+ "caruru": {
+  "titulo": "Caruru"
+ },
+ "abara": {
+  "titulo": "Abará"
+ },
+ "moqueca-baiana": {
+  "titulo": "Moqueca baiana"
+ },
+ "bobo-de-camarao": {
+  "titulo": "Bobó de camarão"
+ },
+ "baiao-de-dois": {
+  "titulo": "Baião de dois"
+ },
+ "carne-de-sol-com-macaxeira": {
+  "titulo": "Carne de sol com macaxeira",
+  "wp": "Carne de sol"
+ },
+ "buchada-de-bode": {
+  "titulo": "Buchada de bode"
+ },
+ "sarapatel": {
+  "titulo": "Sarapatel",
+  "wp": "Sarapatel"
+ },
+ "cuscuz-nordestino": {
+  "titulo": "Cuscuz nordestino",
+  "wp": "Cuscuz"
+ },
+ "tapioca": {
+  "titulo": "Tapioca"
+ },
+ "queijo-coalho-na-brasa": {
+  "titulo": "Queijo coalho na brasa",
+  "q": "queijo coalho espeto praia"
+ },
+ "galinha-de-cabidela": {
+  "titulo": "Galinha de cabidela",
+  "wp": "Cabidela"
+ },
+ "bolo-de-rolo": {
+  "titulo": "Bolo de rolo"
+ },
+ "cartola-sobremesa": {
+  "titulo": "Cartola (sobremesa)",
+  "q": "cartola sobremesa banana queijo"
+ },
+ "bolo-souza-leao": {
+  "titulo": "Bolo Souza Leão",
+  "q": "bolo Souza Leão"
+ },
+ "mungunza": {
+  "titulo": "Mungunzá",
+  "wp": "Canjica"
+ },
+ "pamonha": {
+  "titulo": "Pamonha",
+  "wp": "Pamonha"
+ },
+ "rapadura": {
+  "titulo": "Rapadura",
+  "wp": "Rapadura"
+ },
+ "caranguejo-uca": {
+  "titulo": "Caranguejo-uçá",
+  "wp": "Ucides cordatus"
+ },
+ "sururu-de-capote": {
+  "titulo": "Sururu de capote",
+  "q": "sururu Maceió"
+ },
+ "peixada-cearense": {
+  "titulo": "Peixada cearense",
+  "q": "peixada cearense"
+ },
+ "cajuina": {
+  "titulo": "Cajuína",
+  "wp": "Cajuína"
+ },
+ "arroz-de-cuxa": {
+  "titulo": "Arroz de cuxá"
+ },
+ "torta-de-camarao": {
+  "titulo": "Torta de camarão",
+  "q": "torta de camarão São Luís"
+ },
+ "maria-isabel": {
+  "titulo": "Maria Isabel",
+  "q": "arroz maria isabel"
+ },
+ "queijo-de-manteiga": {
+  "titulo": "Queijo de manteiga",
+  "wp": "Queijo de manteiga"
+ },
+ "pe-de-moleque": {
+  "titulo": "Pé de moleque",
+  "wp": "Pé de moleque"
+ },
+ "canjica": {
+  "titulo": "Canjica",
+  "wp": "Canjica"
+ },
+ "pirao-de-peixe": {
+  "titulo": "Pirão de peixe",
+  "wp": "Pirão"
+ },
+ "feira-de-caruaru": {
+  "titulo": "Feira de Caruaru",
+  "q": "feira de Caruaru comida"
+ },
+ "pequi": {
+  "titulo": "Pequi",
+  "wp": "Pequi"
+ },
+ "arroz-com-pequi": {
+  "titulo": "Arroz com pequi",
+  "q": "arroz com pequi"
+ },
+ "galinhada": {
+  "titulo": "Galinhada",
+  "wp": "Galinhada"
+ },
+ "empadao-goiano": {
+  "titulo": "Empadão goiano"
+ },
+ "guariroba": {
+  "titulo": "Guariroba",
+  "q": "guariroba palmito amargo"
+ },
+ "mojica-de-pintado": {
+  "titulo": "Mojica de pintado",
+  "q": "mojica de pintado"
+ },
+ "furrundu": {
+  "titulo": "Furrundu",
+  "q": "furrundu doce Cuiabá"
+ },
+ "bolo-de-arroz": {
+  "titulo": "Bolo de arroz",
+  "q": "bolo de arroz Cuiabá"
+ },
+ "pacu-assado": {
+  "titulo": "Pacu assado",
+  "wp": "Pacu"
+ },
+ "soba": {
+  "titulo": "Sobá"
+ },
+ "chipa": {
+  "titulo": "Chipa",
+  "wp": "Chipa"
+ },
+ "sopa-paraguaia": {
+  "titulo": "Sopa paraguaia",
+  "wp": "Sopa paraguaia"
+ },
+ "terere": {
+  "titulo": "Tereré",
+  "wp": "Tereré"
+ },
+ "pao-de-queijo": {
+  "titulo": "Pão de queijo"
+ },
+ "tutu-de-feijao": {
+  "titulo": "Tutu de feijão"
+ },
+ "feijao-tropeiro": {
+  "titulo": "Feijão tropeiro"
+ },
+ "frango-com-quiabo": {
+  "titulo": "Frango com quiabo",
+  "wp": "Frango com quiabo"
+ },
+ "queijo-do-serro": {
+  "titulo": "Queijo do Serro",
+  "wp": "Queijo minas artesanal"
+ },
+ "doce-de-leite": {
+  "titulo": "Doce de leite",
+  "wp": "Doce de leite"
+ },
+ "goiabada-cascao": {
+  "titulo": "Goiabada cascão",
+  "q": "goiabada cascão"
+ },
+ "broa-de-milho": {
+  "titulo": "Broa de milho",
+  "wp": "Broa"
+ },
+ "cachaca-artesanal": {
+  "titulo": "Cachaça artesanal",
+  "wp": "Cachaça"
+ },
+ "feijoada": {
+  "titulo": "Feijoada"
+ },
+ "bolinho-de-bacalhau": {
+  "titulo": "Bolinho de bacalhau",
+  "wp": "Bolinho de bacalhau"
+ },
+ "biscoito-globo": {
+  "titulo": "Biscoito Globo",
+  "q": "Biscoito Globo praia Rio"
+ },
+ "moqueca-capixaba": {
+  "titulo": "Moqueca capixaba",
+  "wp": "Moqueca capixaba"
+ },
+ "torta-capixaba": {
+  "titulo": "Torta capixaba",
+  "wp": "Torta capixaba"
+ },
+ "casquinha-de-siri": {
+  "titulo": "Casquinha de siri",
+  "wp": "Casquinha de siri"
+ },
+ "pastel-de-feira": {
+  "titulo": "Pastel de feira",
+  "wp": "Pastel"
+ },
+ "sanduiche-de-mortadela": {
+  "titulo": "Sanduíche de mortadela",
+  "wp": "Sanduíche de mortadela"
+ },
+ "virado-a-paulista": {
+  "titulo": "Virado à paulista"
+ },
+ "cuscuz-paulista": {
+  "titulo": "Cuscuz paulista",
+  "q": "cuscuz paulista"
+ },
+ "pizza-paulistana": {
+  "titulo": "Pizza paulistana",
+  "wp": "Pizza"
+ },
+ "bauru": {
+  "titulo": "Bauru",
+  "wp": "Bauru (sanduíche)"
+ },
+ "yakisoba-brasileiro": {
+  "titulo": "Yakisoba brasileiro",
+  "wp": "Yakisoba"
+ },
+ "esfiha": {
+  "titulo": "Esfiha",
+  "wp": "Esfiha"
+ },
+ "coxinha": {
+  "titulo": "Coxinha",
+  "wp": "Coxinha"
+ },
+ "brigadeiro": {
+  "titulo": "Brigadeiro",
+  "wp": "Brigadeiro"
+ },
+ "churrasco-gaucho": {
+  "titulo": "Churrasco gaúcho"
+ },
+ "chimarrao": {
+  "titulo": "Chimarrão"
+ },
+ "arroz-carreteiro": {
+  "titulo": "Arroz carreteiro",
+  "wp": "Arroz de carreteiro"
+ },
+ "galeto-al-primo-canto": {
+  "titulo": "Galeto al primo canto",
+  "q": "galeto al primo canto"
+ },
+ "polenta-frita": {
+  "titulo": "Polenta frita",
+  "wp": "Polenta"
+ },
+ "sagu-com-creme": {
+  "titulo": "Sagu com creme",
+  "wp": "Sagu"
+ },
+ "doces-de-pelotas": {
+  "titulo": "Doces de Pelotas",
+  "q": "doces de Pelotas"
+ },
+ "cuca": {
+  "titulo": "Cuca",
+  "wp": "Cuca (bolo)"
+ },
+ "cafe-colonial": {
+  "titulo": "Café colonial",
+  "q": "café colonial mesa"
+ },
+ "barreado": {
+  "titulo": "Barreado",
+  "wp": "Barreado"
+ },
+ "pinhao": {
+  "titulo": "Pinhão",
+  "wp": "Pinhão"
+ },
+ "tainha-na-brasa": {
+  "titulo": "Tainha na brasa",
+  "wp": "Tainha"
+ },
+ "ostras-de-florianopolis": {
+  "titulo": "Ostras de Florianópolis",
+  "wp": "Ostra"
+ },
+ "camarao-na-moranga": {
+  "titulo": "Camarão na moranga",
+  "q": "camarão na moranga"
+ },
+ "marreco-recheado": {
+  "titulo": "Marreco recheado",
+  "q": "marreco recheado"
+ },
+ "vale-dos-vinhedos": {
+  "titulo": "Vinho dos Vales da Serra Gaúcha",
+  "wp": "Vale dos Vinhedos"
+ },
+ "arroz-com-feijao": {
+  "titulo": "Arroz com feijão",
+  "wp": "Arroz com feijão"
+ },
+ "farofa": {
+  "titulo": "Farofa",
+  "wp": "Farofa"
+ },
+ "pao-frances": {
+  "titulo": "Pão francês",
+  "wp": "Pão francês"
+ },
+ "churrasco-de-fim-de-semana": {
+  "titulo": "Churrasco de fim de semana",
+  "q": "churrasco brasileiro"
+ },
+ "caipirinha": {
+  "titulo": "Caipirinha",
+  "wp": "Caipirinha"
+ },
+ "quindim": {
+  "titulo": "Quindim",
+  "wp": "Quindim"
+ },
+ "pudim-de-leite": {
+  "titulo": "Pudim de leite",
+  "wp": "Pudim de leite condensado"
+ },
+ "beijinho": {
+  "titulo": "Beijinho",
+  "wp": "Beijinho"
+ },
+ "pacoca": {
+  "titulo": "Paçoca",
+  "wp": "Paçoca"
+ },
+ "bolo-de-fuba": {
+  "titulo": "Bolo de fubá",
+  "wp": "Bolo de fubá"
+ },
+ "bolo-de-cenoura-com-chocolate": {
+  "titulo": "Bolo de cenoura com chocolate",
+  "q": "bolo de cenoura com cobertura de chocolate"
+ },
+ "acai-na-tigela": {
+  "titulo": "Açaí na tigela",
+  "wp": "Açaí"
+ },
+ "cafe-coado": {
+  "titulo": "Café coado",
+  "wp": "Café"
+ },
+ "mandioca-frita": {
+  "titulo": "Mandioca frita",
+  "wp": "Mandioca"
+ },
+ "kibe": {
+  "titulo": "Kibe",
+  "wp": "Quibe"
+ },
+ "romeu-e-julieta": {
+  "titulo": "Romeu e Julieta",
+  "wp": "Romeu e Julieta (sobremesa)"
+ },
+ "cocada": {
+  "titulo": "Cocada",
+  "wp": "Cocada"
+ },
+ "bolo-de-macaxeira": {
+  "titulo": "Bolo de macaxeira",
+  "wp": "Bolo de aipim"
+ },
+ "doce-de-caju": {
+  "titulo": "Doce de caju",
+  "wp": "Caju"
+ },
+ "mocoto": {
+  "titulo": "Mocotó",
+  "wp": "Mocotó"
+ },
+ "escondidinho": {
+  "titulo": "Escondidinho",
+  "q": "escondidinho de carne seca"
+ },
+ "caldo-de-cana": {
+  "titulo": "Caldo de cana",
+  "wp": "Garapa"
+ },
+ "torresmo": {
+  "titulo": "Torresmo",
+  "wp": "Torresmo"
+ },
+ "picanha": {
+  "titulo": "Picanha",
+  "wp": "Picanha"
+ },
+ "rabada": {
+  "titulo": "Rabada",
+  "wp": "Rabada"
+ },
+ "bacuri": {
+  "titulo": "Bacuri",
+  "wp": "Bacuri"
+ },
+ "pupunha": {
+  "titulo": "Pupunha",
+  "wp": "Pupunha"
+ },
+ "tucuma": {
+  "titulo": "Tucumã",
+  "wp": "Tucumã"
+ },
+ "umbu": {
+  "titulo": "Umbu",
+  "wp": "Umbu"
+ },
+ "jabuticaba": {
+  "titulo": "Jabuticaba",
+  "wp": "Jabuticaba"
+ },
+ "mangaba": {
+  "titulo": "Mangaba",
+  "wp": "Mangaba"
+ },
+ "cagaita": {
+  "titulo": "Cagaita",
+  "wp": "Cagaita"
+ },
+ "caja": {
+  "titulo": "Cajá",
+  "wp": "Cajá"
+ },
+ "pitanga": {
+  "titulo": "Pitanga",
+  "wp": "Pitanga"
+ },
+ "cambuci": {
+  "titulo": "Cambuci",
+  "wp": "Cambuci"
+ },
+ "quibebe": {
+  "titulo": "Quibebe",
+  "wp": "Quibebe"
+ },
+ "rabanada": {
+  "titulo": "Rabanada",
+  "wp": "Rabanada"
+ },
+ "capitaes-da-areia": {
+  "titulo": "Capitães da Areia",
+  "wp": "Jorge Amado"
+ },
+ "grande-sertao-veredas": {
+  "titulo": "Grande Sertão: Veredas",
+  "wp": "João Guimarães Rosa"
+ },
+ "memorias-postumas-de-bras-cubas": {
+  "titulo": "Memórias Póstumas de Brás Cubas",
+  "wp": "Machado de Assis"
+ },
+ "dom-casmurro": {
+  "titulo": "Dom Casmurro",
+  "wp": "Cosme Velho",
+  "q": "Machado de Assis"
+ },
+ "a-paixao-segundo-g-h": {
+  "titulo": "A Paixão Segundo G.H.",
+  "wp": "Clarice Lispector"
+ },
+ "a-hora-da-estrela": {
+  "titulo": "A Hora da Estrela",
+  "wp": "Clarice Lispector",
+  "q": "Clarice Lispector escritora"
+ },
+ "vidas-secas": {
+  "titulo": "Vidas Secas",
+  "wp": "Graciliano Ramos"
+ },
+ "os-sertoes": {
+  "titulo": "Os Sertões",
+  "wp": "Euclides da Cunha"
+ },
+ "ideias-para-adiar-o-fim-do-mundo": {
+  "titulo": "Ideias para Adiar o Fim do Mundo",
+  "wp": "Ailton Krenak"
+ },
+ "olhai-os-lirios-do-campo": {
+  "titulo": "Olhai os Lírios do Campo",
+  "wp": "Erico Verissimo"
+ },
+ "o-tempo-e-o-vento": {
+  "titulo": "O Tempo e o Vento",
+  "wp": "Erico Verissimo"
+ },
+ "o-cortico": {
+  "titulo": "O Cortiço",
+  "wp": "Aluísio Azevedo"
+ },
+ "olhos-d-agua": {
+  "titulo": "Olhos d'Água",
+  "wp": "Conceição Evaristo"
+ },
+ "poncia-vicencio": {
+  "titulo": "Ponciá Vicêncio",
+  "wp": "Conceição Evaristo"
+ },
+ "quarto-de-despejo": {
+  "titulo": "Quarto de Despejo",
+  "wp": "Carolina Maria de Jesus"
+ },
+ "ursula": {
+  "titulo": "Úrsula",
+  "wp": "Maria Firmina dos Reis"
+ },
+ "iracema": {
+  "titulo": "Iracema",
+  "wp": "José de Alencar"
+ },
+ "triste-fim-de-policarpo-quaresma": {
+  "titulo": "Triste Fim de Policarpo Quaresma",
+  "wp": "Lima Barreto"
+ },
+ "meu-pe-de-laranja-lima": {
+  "titulo": "Meu Pé de Laranja Lima",
+  "wp": "José Mauro de Vasconcelos"
+ },
+ "macunaima": {
+  "titulo": "Macunaíma",
+  "wp": "Mário de Andrade"
+ },
+ "o-quinze": {
+  "titulo": "O Quinze",
+  "wp": "Rachel de Queiroz"
+ },
+ "morte-e-vida-severina": {
+  "titulo": "Morte e Vida Severina",
+  "wp": "João Cabral de Melo Neto"
+ },
+ "torto-arado": {
+  "titulo": "Torto Arado",
+  "wp": "Itamar Vieira Junior"
+ },
+ "drummond": {
+  "titulo": "Antologia poética de Drummond",
+  "wp": "Carlos Drummond de Andrade"
+ },
+ "cora-coralina": {
+  "titulo": "Cora Coralina",
+  "wp": "Cora Coralina"
+ },
+ "literatura-de-cordel": {
+  "titulo": "Literatura de cordel",
+  "wp": "Literatura de cordel"
+ },
+ "patativa-do-assare": {
+  "titulo": "Patativa do Assaré",
+  "wp": "Patativa do Assaré"
+ },
+ "tarsila-do-amaral": {
+  "titulo": "Tarsila do Amaral",
+  "wp": "Tarsila do Amaral"
+ },
+ "candido-portinari": {
+  "titulo": "Candido Portinari",
+  "wp": "Candido Portinari"
+ },
+ "di-cavalcanti": {
+  "titulo": "Di Cavalcanti",
+  "wp": "Di Cavalcanti"
+ },
+ "aleijadinho": {
+  "titulo": "Aleijadinho",
+  "wp": "Aleijadinho"
+ },
+ "mestre-vitalino": {
+  "titulo": "Mestre Vitalino",
+  "wp": "Mestre Vitalino"
+ },
+ "j-borges": {
+  "titulo": "J. Borges",
+  "wp": "J. Borges"
+ },
+ "athos-bulcao": {
+  "titulo": "Athos Bulcão",
+  "wp": "Athos Bulcão"
+ },
+ "oscar-niemeyer": {
+  "titulo": "Oscar Niemeyer",
+  "wp": "Oscar Niemeyer"
+ },
+ "catedral-de-brasilia": {
+  "titulo": "Catedral de Brasília",
+  "wp": "Catedral Metropolitana de Brasília"
+ },
+ "escadaria-selaron": {
+  "titulo": "Escadaria Selarón",
+  "wp": "Escadaria Selarón"
+ },
+ "beco-do-batman": {
+  "titulo": "Beco do Batman",
+  "wp": "Beco do Batman"
+ },
+ "os-gemeos": {
+  "titulo": "Os Gêmeos",
+  "wp": "Os Gêmeos"
+ },
+ "eduardo-kobra": {
+  "titulo": "Eduardo Kobra",
+  "wp": "Eduardo Kobra"
+ },
+ "vik-muniz": {
+  "titulo": "Vik Muniz",
+  "wp": "Vik Muniz"
+ },
+ "mauricio-de-sousa": {
+  "titulo": "Mauricio de Sousa",
+  "wp": "Mauricio de Sousa"
+ },
+ "ziraldo": {
+  "titulo": "Ziraldo",
+  "wp": "Ziraldo"
+ },
+ "instituto-inhotim": {
+  "titulo": "Instituto Inhotim",
+  "wp": "Instituto Inhotim"
+ },
+ "ceramica-marajoara": {
+  "titulo": "Cerâmica marajoara",
+  "wp": "Cerâmica marajoara"
+ },
+ "jaider-esbell": {
+  "titulo": "Jaider Esbell",
+  "wp": "Jaider Esbell"
+ },
+ "xilogravura-nordestina": {
+  "titulo": "Xilogravura nordestina",
+  "wp": "Xilogravura"
+ },
+ "deus-e-o-diabo-na-terra-do-sol": {
+  "titulo": "Deus e o Diabo na Terra do Sol",
+  "wp": "Glauber Rocha"
+ },
+ "dragao-da-maldade": {
+  "titulo": "O Dragão da Maldade contra o Santo Guerreiro",
+  "wp": "Glauber Rocha"
+ },
+ "cidade-de-deus": {
+  "titulo": "Cidade de Deus",
+  "wp": "Cidade de Deus (Rio de Janeiro)"
+ },
+ "o-auto-da-compadecida": {
+  "titulo": "O Auto da Compadecida",
+  "wp": "Cabaceiras"
+ },
+ "tropa-de-elite": {
+  "titulo": "Tropa de Elite",
+  "wp": "Batalhão de Operações Policiais Especiais"
+ },
+ "ainda-estou-aqui": {
+  "titulo": "Ainda Estou Aqui",
+  "wp": "Fernanda Torres"
+ },
+ "central-do-brasil": {
+  "titulo": "Central do Brasil",
+  "wp": "Estação Central do Brasil"
+ },
+ "o-pagador-de-promessas": {
+  "titulo": "O Pagador de Promessas",
+  "wp": "Igreja de Santa Bárbara (Salvador)"
+ },
+ "bacurau": {
+  "titulo": "Bacurau",
+  "wp": "Kleber Mendonça Filho"
+ },
+ "que-horas-ela-volta": {
+  "titulo": "Que Horas Ela Volta?",
+  "wp": "Regina Casé"
+ },
+ "o-som-ao-redor": {
+  "titulo": "O Som ao Redor",
+  "wp": "Recife"
+ },
+ "vidas-secas-filme": {
+  "titulo": "Vidas Secas (filme)",
+  "wp": "Nelson Pereira dos Santos"
+ },
+ "saneamento-basico-o-filme": {
+  "titulo": "Saneamento Básico, o Filme",
+  "wp": "Jorge Furtado"
+ },
+ "minha-mae-e-uma-peca": {
+  "titulo": "Minha Mãe É uma Peça",
+  "wp": "Paulo Gustavo"
+ },
+ "macunaima-filme": {
+  "titulo": "Macunaíma (filme)",
+  "wp": "Joaquim Pedro de Andrade"
+ },
+ "grande-otelo": {
+  "titulo": "Grande Otelo",
+  "wp": "Grande Otelo"
+ },
+ "a-grande-familia": {
+  "titulo": "A Grande Família",
+  "wp": "Marco Nanini"
+ },
+ "avenida-brasil": {
+  "titulo": "Avenida Brasil",
+  "wp": "Avenida Brasil (Rio de Janeiro)"
+ },
+ "o-clone": {
+  "titulo": "O Clone",
+  "wp": "Fez (Marrocos)"
+ },
+ "rock-santeiro": {
+  "titulo": "Rock Santeiro",
+  "wp": "Mário Prata"
+ },
+ "senhora-do-destino": {
+  "titulo": "Senhora do Destino",
+  "wp": "Aguinaldo Silva"
+ },
+ "mulheres-de-areia": {
+  "titulo": "Mulheres de Areia",
+  "wp": "Glória Pires"
+ },
+ "a-viagem": {
+  "titulo": "A Viagem",
+  "wp": "Allan Kardec"
+ },
+ "bebe-a-bordo": {
+  "titulo": "Bebê a Bordo",
+  "wp": "Carlos Lombardi"
+ },
+ "malhacao": {
+  "titulo": "Malhação",
+  "q": "Projac Rio de Janeiro"
+ },
+ "tapas-e-beijos": {
+  "titulo": "Tapas e Beijos",
+  "wp": "Andréa Beltrão"
+ },
+ "sitio-do-picapau-amarelo": {
+  "titulo": "Sítio do Picapau Amarelo",
+  "wp": "Monteiro Lobato"
+ },
+ "garota-do-momento": {
+  "titulo": "Garota do Momento",
+  "wp": "Rede Globo"
+ },
+ "castelo-ra-tim-bum": {
+  "titulo": "Castelo Rá-Tim-Bum",
+  "q": "Castelo Rá-Tim-Bum"
+ },
+ "silvio-santos": {
+  "titulo": "Silvio Santos",
+  "wp": "Silvio Santos"
+ },
+ "mico-leao-dourado": {
+  "titulo": "Mico-leão-dourado",
+  "wp": "Mico-leão-dourado"
+ },
+ "arara-azul-de-lear": {
+  "titulo": "Arara-azul-de-lear",
+  "wp": "Arara-azul-de-lear"
+ },
+ "onca-pintada": {
+  "titulo": "Onça-pintada",
+  "wp": "Onça-pintada"
+ },
+ "lobo-guara": {
+  "titulo": "Lobo-guará",
+  "wp": "Lobo-guará"
+ },
+ "boto-cor-de-rosa": {
+  "titulo": "Boto-cor-de-rosa",
+  "wp": "Boto-cor-de-rosa"
+ },
+ "ariranha": {
+  "titulo": "Ariranha",
+  "wp": "Ariranha"
+ },
+ "coruja-buraqueira": {
+  "titulo": "Coruja-buraqueira",
+  "wp": "Athene cunicularia"
+ },
+ "jiboia": {
+  "titulo": "Jiboia",
+  "wp": "Boa constrictor"
+ },
+ "tamandua-bandeira": {
+  "titulo": "Tamanduá-bandeira",
+  "wp": "Tamanduá-bandeira"
+ },
+ "tucano-toco": {
+  "titulo": "Tucano-toco",
+  "wp": "Tucano-toco"
+ },
+ "arara-azul": {
+  "titulo": "Arara-azul",
+  "wp": "Arara-azul-grande"
+ },
+ "capivara": {
+  "titulo": "Capivara",
+  "wp": "Capivara"
+ },
+ "preguica": {
+  "titulo": "Preguiça",
+  "wp": "Bicho-preguiça"
+ },
+ "tatu-bola": {
+  "titulo": "Tatu-bola",
+  "wp": "Tatu-bola"
+ },
+ "peixe-boi-da-amazonia": {
+  "titulo": "Peixe-boi-da-amazônia",
+  "wp": "Peixe-boi-da-amazônia"
+ },
+ "pirarucu": {
+  "titulo": "Pirarucu",
+  "wp": "Pirarucu"
+ },
+ "jacare-do-pantanal": {
+  "titulo": "Jacaré-do-pantanal",
+  "wp": "Jacaré-do-pantanal"
+ },
+ "baleia-jubarte": {
+  "titulo": "Baleia-jubarte",
+  "wp": "Baleia-jubarte"
+ },
+ "tartaruga-marinha": {
+  "titulo": "Tartaruga-marinha",
+  "wp": "Projeto Tamar"
+ },
+ "sabia-laranjeira": {
+  "titulo": "Sabiá-laranjeira",
+  "wp": "Sabiá-laranjeira"
+ },
+ "vitoria-regia": {
+  "titulo": "Vitória-régia",
+  "wp": "Victoria amazonica"
+ },
+ "ipe-amarelo": {
+  "titulo": "Ipê-amarelo",
+  "wp": "Ipê-amarelo"
+ },
+ "pau-brasil": {
+  "titulo": "Pau-brasil",
+  "wp": "Pau-brasil"
+ },
+ "araucaria": {
+  "titulo": "Araucária",
+  "wp": "Araucária"
+ },
+ "mandacaru": {
+  "titulo": "Mandacaru",
+  "wp": "Mandacaru"
+ },
+ "buriti": {
+  "titulo": "Buriti",
+  "wp": "Mauritia flexuosa"
+ },
+ "seringueira": {
+  "titulo": "Seringueira",
+  "wp": "Seringueira"
+ },
+ "santos-dumont": {
+  "titulo": "Santos Dumont",
+  "wp": "Alberto Santos-Dumont"
+ },
+ "carlos-marighella": {
+  "titulo": "Carlos Marighella",
+  "wp": "Carlos Marighella"
+ },
+ "leonel-brizola": {
+  "titulo": "Leonel Brizola",
+  "wp": "Leonel Brizola"
+ },
+ "luiz-carlos-prestes": {
+  "titulo": "Luiz Carlos Prestes",
+  "wp": "Luís Carlos Prestes"
+ },
+ "machado-de-assis": {
+  "titulo": "Machado de Assis",
+  "wp": "Machado de Assis"
+ },
+ "carolina-maria-de-jesus": {
+  "titulo": "Carolina Maria de Jesus",
+  "wp": "Carolina Maria de Jesus"
+ },
+ "zumbi-dos-palmares": {
+  "titulo": "Zumbi dos Palmares",
+  "wp": "Zumbi dos Palmares"
+ },
+ "luiz-gama": {
+  "titulo": "Luiz Gama",
+  "wp": "Luiz Gama"
+ },
+ "lelia-gonzalez": {
+  "titulo": "Lélia Gonzalez",
+  "wp": "Lélia Gonzalez"
+ },
+ "abdias-nascimento": {
+  "titulo": "Abdias Nascimento",
+  "wp": "Abdias Nascimento"
+ },
+ "marielle-franco": {
+  "titulo": "Marielle Franco",
+  "wp": "Marielle Franco"
+ },
+ "chico-mendes": {
+  "titulo": "Chico Mendes",
+  "wp": "Chico Mendes"
+ },
+ "raoni-metuktire": {
+  "titulo": "Raoni Metuktire",
+  "wp": "Raoni Metuktire"
+ },
+ "davi-kopenawa": {
+  "titulo": "Davi Kopenawa",
+  "wp": "Davi Kopenawa"
+ },
+ "ailton-krenak": {
+  "titulo": "Ailton Krenak",
+  "wp": "Ailton Krenak"
+ },
+ "marta": {
+  "titulo": "Marta",
+  "wp": "Marta Vieira da Silva"
+ },
+ "pele": {
+  "titulo": "Pelé",
+  "wp": "Pelé"
+ },
+ "candido-rondon": {
+  "titulo": "Cândido Rondon",
+  "wp": "Cândido Rondon"
+ },
+ "lampiao": {
+  "titulo": "Lampião",
+  "wp": "Lampião"
+ },
+ "padre-cicero": {
+  "titulo": "Padre Cícero",
+  "wp": "Padre Cícero"
+ },
+ "mestre-bimba": {
+  "titulo": "Mestre Bimba",
+  "wp": "Mestre Bimba"
+ },
+ "mestre-pastinha": {
+  "titulo": "Mestre Pastinha",
+  "wp": "Mestre Pastinha"
+ },
+ "dom-pedro-ii": {
+  "titulo": "Dom Pedro II",
+  "wp": "Pedro II do Brasil"
+ },
+ "cirio-de-nazare": {
+  "titulo": "Círio de Nazaré",
+  "wp": "Círio de Nazaré"
+ },
+ "festival-de-parintins": {
+  "titulo": "Festival de Parintins",
+  "wp": "Festival Folclórico de Parintins"
+ },
+ "carimbo": {
+  "titulo": "Carimbó",
+  "wp": "Carimbó"
+ },
+ "marabaixo": {
+  "titulo": "Marabaixo",
+  "wp": "Marabaixo"
+ },
+ "bumba-meu-boi": {
+  "titulo": "Bumba meu boi",
+  "wp": "Bumba meu boi"
+ },
+ "tambor-de-crioula": {
+  "titulo": "Tambor de crioula",
+  "wp": "Tambor de crioula"
+ },
+ "frevo": {
+  "titulo": "Frevo",
+  "wp": "Frevo"
+ },
+ "maracatu-nacao": {
+  "titulo": "Maracatu Nação",
+  "wp": "Maracatu"
+ },
+ "galo-da-madrugada": {
+  "titulo": "Galo da Madrugada",
+  "wp": "Galo da Madrugada"
+ },
+ "ciranda": {
+  "titulo": "Ciranda",
+  "wp": "Ciranda"
+ },
+ "sao-joao-de-campina-grande": {
+  "titulo": "São João de Campina Grande",
+  "wp": "São João de Campina Grande"
+ },
+ "sao-joao-de-caruaru": {
+  "titulo": "São João de Caruaru",
+  "wp": "São João de Caruaru"
+ },
+ "quadrilha-junina": {
+  "titulo": "Quadrilha junina",
+  "wp": "Quadrilha (dança)"
+ },
+ "festa-de-iemanja": {
+  "titulo": "Festa de Iemanjá",
+  "wp": "Festa de Iemanjá"
+ },
+ "lavagem-do-bonfim": {
+  "titulo": "Lavagem do Bonfim",
+  "wp": "Lavagem do Bonfim"
+ },
+ "capoeira": {
+  "titulo": "Capoeira",
+  "wp": "Capoeira"
+ },
+ "samba-de-roda-do-reconcavo": {
+  "titulo": "Samba de roda do Recôncavo",
+  "wp": "Samba de roda"
+ },
+ "reisado": {
+  "titulo": "Reisado",
+  "wp": "Reisado"
+ },
+ "cavalhadas-de-pirenopolis": {
+  "titulo": "Cavalhadas de Pirenópolis",
+  "wp": "Cavalhadas"
+ },
+ "siriri": {
+  "titulo": "Siriri",
+  "wp": "Siriri"
+ },
+ "cururu": {
+  "titulo": "Cururu",
+  "wp": "Cururu"
+ },
+ "carnaval-do-rio-de-janeiro": {
+  "titulo": "Carnaval do Rio de Janeiro",
+  "wp": "Carnaval do Rio de Janeiro"
+ },
+ "jongo": {
+  "titulo": "Jongo",
+  "wp": "Jongo"
+ },
+ "congado": {
+  "titulo": "Congado",
+  "wp": "Congado"
+ },
+ "folia-de-reis": {
+  "titulo": "Folia de Reis",
+  "wp": "Folia de Reis"
+ },
+ "festa-do-divino": {
+  "titulo": "Festa do Divino",
+  "wp": "Festa do Divino Espírito Santo"
+ },
+ "fandango-caicara": {
+  "titulo": "Fandango caiçara",
+  "wp": "Fandango"
+ },
+ "boi-de-mamao": {
+  "titulo": "Boi de mamão",
+  "wp": "Boi de mamão"
+ },
+ "semana-farroupilha": {
+  "titulo": "Semana Farroupilha",
+  "wp": "Semana Farroupilha"
+ },
+ "oktoberfest-de-blumenau": {
+  "titulo": "Oktoberfest de Blumenau",
+  "wp": "Oktoberfest Blumenau"
+ },
+ "flip-paraty": {
+  "titulo": "Flip – Festa Literária de Paraty",
+  "wp": "Festa Literária Internacional de Paraty"
+ },
+ "festa-junina": {
+  "titulo": "Festa Junina",
+  "wp": "Festa junina"
+ },
+ "yanomami": {
+  "titulo": "Yanomami",
+  "wp": "Yanomami"
+ },
+ "kayapo": {
+  "titulo": "Kayapó",
+  "wp": "Caiapós"
+ },
+ "xavante": {
+  "titulo": "Xavante",
+  "wp": "Xavante"
+ },
+ "guarani": {
+  "titulo": "Guarani",
+  "wp": "Guaranis"
+ },
+ "tikuna": {
+  "titulo": "Tikuna",
+  "wp": "Ticunas"
+ },
+ "pataxo": {
+  "titulo": "Pataxó",
+  "wp": "Pataxó"
+ },
+ "terena": {
+  "titulo": "Terena",
+  "wp": "Terena"
+ },
+ "kaingang": {
+  "titulo": "Kaingang",
+  "wp": "Caingangues"
+ },
+ "wajapi": {
+  "titulo": "Wajãpi",
+  "wp": "Wajãpi"
+ },
+ "karaja": {
+  "titulo": "Karajá",
+  "wp": "Carajás"
+ },
+ "parque-indigena-do-xingu": {
+  "titulo": "Parque Indígena do Xingu",
+  "wp": "Parque Indígena do Xingu"
+ },
+ "kuarup": {
+  "titulo": "Kuarup",
+  "wp": "Kuarup"
+ },
+ "cocar": {
+  "titulo": "Cocar",
+  "wp": "Cocar"
+ },
+ "acampamento-terra-livre": {
+  "titulo": "Acampamento Terra Livre",
+  "wp": "Acampamento Terra Livre"
+ },
+ "sonia-guajajara": {
+  "titulo": "Sônia Guajajara",
+  "wp": "Sônia Guajajara"
+ },
+ "tupinamba": {
+  "titulo": "Tupinambá",
+  "wp": "Tupinambás"
+ },
+ "terra-indigena-raposa-serra-do-sol": {
+  "titulo": "Terra Indígena Raposa Serra do Sol",
+  "wp": "Terra Indígena Raposa Serra do Sol"
+ },
+ "candomble": {
+  "titulo": "Candomblé",
+  "wp": "Candomblé"
+ },
+ "umbanda": {
+  "titulo": "Umbanda",
+  "wp": "Umbanda"
+ },
+ "terreiro-da-casa-branca": {
+  "titulo": "Terreiro da Casa Branca",
+  "wp": "Terreiro da Casa Branca"
+ },
+ "quilombo-dos-palmares": {
+  "titulo": "Quilombo dos Palmares",
+  "wp": "Quilombo dos Palmares"
+ },
+ "quilombo-kalunga": {
+  "titulo": "Quilombo Kalunga",
+  "wp": "Quilombo Kalunga"
+ },
+ "cais-do-valongo": {
+  "titulo": "Cais do Valongo",
+  "wp": "Cais do Valongo"
+ },
+ "pelourinho": {
+  "titulo": "Pelourinho",
+  "wp": "Pelourinho"
+ },
+ "filhos-de-gandhy": {
+  "titulo": "Filhos de Gandhy",
+  "wp": "Filhos de Gandhy"
+ },
+ "museu-afro-brasil": {
+  "titulo": "Museu Afro Brasil",
+  "wp": "Museu Afro Brasil"
+ },
+ "tia-ciata": {
+  "titulo": "Tia Ciata",
+  "wp": "Tia Ciata"
+ },
+ "serra-da-barriga": {
+  "titulo": "Serra da Barriga",
+  "wp": "Serra da Barriga"
+ },
+ "escolas-de-samba": {
+  "titulo": "Escolas de samba",
+  "wp": "Escola de samba"
+ },
+ "renda-renascenca": {
+  "titulo": "Renda renascença",
+  "wp": "Renda renascença"
+ },
+ "renda-de-bilro": {
+  "titulo": "Renda de bilro",
+  "wp": "Renda de bilro"
+ },
+ "renda-irlandesa-de-divina-pastora": {
+  "titulo": "Renda irlandesa de Divina Pastora",
+  "q": "renda irlandesa Divina Pastora"
+ },
+ "chita": {
+  "titulo": "Chita",
+  "wp": "Chita (tecido)"
+ },
+ "traje-de-baiana": {
+  "titulo": "Traje de baiana",
+  "wp": "Baiana de acarajé"
+ },
+ "capim-dourado": {
+  "titulo": "Capim dourado",
+  "wp": "Capim-dourado"
+ },
+ "roupa-de-vaqueiro": {
+  "titulo": "Roupa de vaqueiro",
+  "wp": "Vaqueiro"
+ },
+ "bombacha-gaucha": {
+  "titulo": "Bombacha gaúcha",
+  "wp": "Bombacha"
+ },
+ "havaianas": {
+  "titulo": "Havaianas",
+  "q": "Havaianas sandálias"
+ },
+ "camisa-da-selecao-brasileira": {
+  "titulo": "Camisa da Seleção Brasileira",
+  "wp": "Seleção Brasileira de Futebol"
+ },
+ "biquini": {
+  "titulo": "Biquíni",
+  "q": "biquíni Ipanema"
+ },
+ "pano-da-costa": {
+  "titulo": "Pano da costa",
+  "wp": "Pano da costa"
+ },
+ "nheengatu": {
+  "titulo": "Nheengatu",
+  "wp": "Língua geral amazônica"
+ },
+ "libras": {
+  "titulo": "Libras",
+  "wp": "Língua brasileira de sinais"
+ },
+ "palavras-de-origem-tupi": {
+  "titulo": "Palavras de origem tupi",
+  "wp": "Tupi antigo"
+ },
+ "palavras-de-origem-africana": {
+  "titulo": "Palavras de origem africana",
+  "wp": "Influência africana no português brasileiro"
+ },
+ "pajuba": {
+  "titulo": "Pajubá",
+  "wp": "Pajubá"
+ },
+ "talian": {
+  "titulo": "Talian",
+  "wp": "Talian"
+ },
+ "hunsruckisch": {
+  "titulo": "Hunsrückisch",
+  "wp": "Hunsrückisch"
+ },
+ "pomerano": {
+  "titulo": "Pomerano",
+  "wp": "Língua pomerana"
+ },
+ "sotaque-nordestino": {
+  "titulo": "Sotaque nordestino",
+  "wp": "Nordeste do Brasil"
+ },
+ "bah-e-tche-gauchos": {
+  "titulo": "“Bah” e “tchê” gaúchos",
+  "wp": "Rio Grande do Sul"
+ },
+ "uai-mineiro": {
+  "titulo": "“Uai” mineiro",
+  "wp": "Minas Gerais"
+ },
+ "oxente": {
+  "titulo": "“Oxente” nordestino",
+  "wp": "Nordeste do Brasil"
+ },
+ "fobia-st-dinfna-hotel": {
+  "titulo": "Fobia – St. Dinfna Hotel",
+  "wp": "Fobia – St. Dinfna Hotel"
+ },
+ "horizon-chase-turbo": {
+  "titulo": "Horizon Chase Turbo",
+  "wp": "Horizon Chase"
+ },
+ "dandara": {
+  "titulo": "Dandara",
+  "wp": "Dandara (jogo eletrônico)"
+ },
+ "chroma-squad": {
+  "titulo": "Chroma Squad",
+  "wp": "Chroma Squad"
+ },
+ "peteca": {
+  "titulo": "Peteca",
+  "wp": "Peteca"
+ },
+ "pipa": {
+  "titulo": "Pipa",
+  "wp": "Pipa (brinquedo)"
+ },
+ "bolinha-de-gude": {
+  "titulo": "Bolinha de gude",
+  "wp": "Bola de gude"
+ },
+ "truco": {
+  "titulo": "Truco",
+  "wp": "Truco"
+ },
+ "amarelinha": {
+  "titulo": "Amarelinha",
+  "wp": "Amarelinha"
+ },
+ "piao": {
+  "titulo": "Pião",
+  "wp": "Pião"
+ },
+ "cadeirada-do-datena": {
+  "titulo": "Cadeirada do Datena",
+  "wp": "José Luiz Datena"
+ },
+ "nazare-confusa": {
+  "titulo": "Nazaré Confusa",
+  "wp": "Renata Sorrah"
+ },
+ "errou-do-faustao": {
+  "titulo": "“Errou!” do Faustão",
+  "wp": "Fausto Silva"
+ },
+ "cala-a-boca-galvao": {
+  "titulo": "“Cala a boca, Galvão”",
+  "wp": "Galvão Bueno"
+ }
+}

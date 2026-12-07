@@ -19,7 +19,8 @@
 // depende de: comum.js (window.BP) e do evento "modal:mudou" (modal.js)
 // ============================================================
 (() => {
-    const { icone, esc, ROTULOS, FOCO, listaAudio, youtubeId, corDe, regiaoDe } = window.BP;
+    const { icone, esc, ROTULOS, FOCO, listaAudio, youtubeId, corDe, regiaoNome } = window.BP;
+    const t = window.I18N.t;
 
     // ---------- estrutura ----------
     const COR_PADRAO = '#e11d2a';
@@ -34,16 +35,18 @@
             <path d="M50 9a41 41 0 0 1 35 19" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
         </svg>`;
 
-    const botaoControle = (id, nome, tamanho, estilo) => `
-        <button type="button" id="${id}" aria-label="${nome}"
+    // nome = chave do i18n.js; "fixo" = o texto muda sozinho (ex.: tocar/pausar), então fica fora do data-i18n-aria
+    const botaoControle = (id, nome, tamanho, estilo, fixo = true) => `
+        <button type="button" id="${id}" aria-label="${t(nome)}"${fixo ? ` data-i18n-aria="${nome}"` : ''}
             class="grid ${tamanho} place-items-center rounded-full cursor-pointer disabled:cursor-not-allowed disabled:opacity-40 ${estilo} ${FOCO}"></button>`;
 
     const raiz = document.createElement('aside');
     raiz.id = 'player-audio';
-    raiz.setAttribute('aria-label', 'Lista de áudio');
+    raiz.setAttribute('aria-label', t('pl.aria'));
+    raiz.setAttribute('data-i18n-aria', 'pl.aria');
     raiz.className = 'fixed right-3 bottom-3 z-10 w-72 rounded-3xl bg-white p-3 text-stone-900 shadow-2xl';
     raiz.innerHTML = `
-        <button type="button" id="pa-minimizar" aria-expanded="true" aria-label="Ocultar o player"
+        <button type="button" id="pa-minimizar" aria-expanded="true" aria-label="${t('pl.ocultar')}"
             class="absolute -top-3 left-1/2 grid h-6 w-10 -translate-x-1/2 place-items-center rounded-full bg-white text-stone-700 shadow-md cursor-pointer hover:bg-stone-100 ${FOCO}">
             <span id="pa-min-seta" class="rotate-180">${icone('seta', 'size-4')}</span>
         </button>
@@ -57,16 +60,16 @@
         </div>
 
         <div id="pa-corpo">
-        <input type="range" id="pa-progresso" min="0" max="1000" value="0" aria-label="Progresso da faixa"
+        <input type="range" id="pa-progresso" min="0" max="1000" value="0" aria-label="${t('pl.progresso')}" data-i18n-aria="pl.progresso"
             class="mt-3 w-full cursor-pointer accent-red-500 disabled:cursor-not-allowed">
         <div class="flex justify-between text-[11px] text-stone-500">
             <span id="pa-atual">0:00</span><span id="pa-total">0:00</span>
         </div>
 
         <div class="mt-1 flex items-center justify-center gap-3">
-            ${botaoControle('pa-anterior', 'Faixa anterior', 'size-10', 'hover:bg-stone-100')}
-            ${botaoControle('pa-tocar', 'Tocar', 'size-12', 'bg-stone-900 text-white hover:bg-black')}
-            ${botaoControle('pa-proximo', 'Próxima faixa', 'size-10', 'hover:bg-stone-100')}
+            ${botaoControle('pa-anterior', 'pl.anterior', 'size-10', 'hover:bg-stone-100')}
+            ${botaoControle('pa-tocar', 'pl.tocar', 'size-12', 'bg-stone-900 text-white hover:bg-black', false)}
+            ${botaoControle('pa-proximo', 'pl.proxima', 'size-10', 'hover:bg-stone-100')}
         </div>
 
         <button type="button" id="pa-abrir" aria-expanded="false" aria-controls="pa-lista"
@@ -99,8 +102,8 @@
     function fonteDe(item) {
         const m = item.midia || {};
         const src = item.tipo === 'video' ? (m.audio || m.video || m.src) : (m.audio || m.src);
-        if (!src) return { erro: 'Este conteúdo ainda não tem arquivo de áudio.' };
-        if (youtubeId(src)) return { erro: 'Links do YouTube só tocam no visualizador por enquanto.' };
+        if (!src) return { erro: 'pl.semArquivo' };          // o erro guarda a chave do texto (traduzida em desenhar)
+        if (youtubeId(src)) return { erro: 'pl.youtube' };
         return { src };
     }
 
@@ -133,23 +136,23 @@
                             : `<span class="grid size-8 shrink-0 place-items-center rounded-md text-black/40" style="background:${COR_PROVISORIA}">${icone(item.tipo, 'size-4')}</span>`}
                         <span class="min-w-0">
                             <span class="block truncate text-sm font-semibold">${esc(item.titulo)}</span>
-                            <span class="block truncate text-[11px] text-stone-500">${ROTULOS[item.tipo]} · ${esc(regiaoDe(item))}</span>
+                            <span class="block truncate text-[11px] text-stone-500">${ROTULOS[item.tipo]} · ${esc(regiaoNome(item))}</span>
                         </span>
                     </button>
-                    <button type="button" data-remover="${esc(item.id)}" aria-label="Remover ${esc(item.titulo)} da lista"
+                    <button type="button" data-remover="${esc(item.id)}" aria-label="${esc(t('pl.remover', { x: item.titulo }))}"
                         class="grid size-7 shrink-0 place-items-center rounded-full cursor-pointer hover:bg-stone-200 ${FOCO}">${icone('fechar', 'size-3.5')}</button>
                 </li>`).join('')
-            : '<li class="px-2 py-3 text-sm text-stone-500">A lista está vazia.</li>';
+            : `<li class="px-2 py-3 text-sm text-stone-500">${t('pl.vazia')}</li>`;
     }
 
     function desenhar() {
         const item = atual();
         const vazio = fila.length === 0;
 
-        elTitulo.textContent = item ? item.titulo : 'Nenhum áudio na lista';
+        elTitulo.textContent = item ? item.titulo : t('pl.nenhum');
         elSub.className = `truncate text-xs ${aviso ? 'text-red-600' : 'text-stone-500'}`;
-        elSub.textContent = aviso
-            || (item ? `${ROTULOS[item.tipo]} · ${regiaoDe(item)}` : 'Adicione vídeos e áudios pelo visualizador');
+        elSub.textContent = aviso ? t(aviso)
+            : (item ? `${ROTULOS[item.tipo]} · ${regiaoNome(item)}` : t('pl.adicione'));
 
         const cor = (item && corDe(item)) || COR_PADRAO;
         elDisco.style.background = cor;
@@ -160,13 +163,13 @@
         btnProximo.innerHTML = icone('proximo', 'size-5');
         btnTocar.innerHTML = icone(tocando ? 'pause' : 'play', 'size-5') ;
         btnTocar.firstElementChild.classList.toggle('fill-current', !tocando);
-        btnTocar.setAttribute('aria-label', tocando ? 'Pausar' : 'Tocar');
+        btnTocar.setAttribute('aria-label', tocando ? t('pl.pausar') : t('pl.tocar'));
 
         btnAnterior.disabled = btnProximo.disabled = fila.length < 2;
         btnTocar.disabled = vazio;
         elProgresso.disabled = vazio;
 
-        elContagem.textContent = `Lista de áudio (${fila.length})`;
+        elContagem.textContent = t('pl.contagem', { n: fila.length });
         desenharLista();
         desenharProgresso();
     }
@@ -203,7 +206,7 @@
             aviso = '';
         } catch (e) {
             tocando = false;
-            aviso = 'Não foi possível tocar este arquivo.';
+            aviso = 'pl.erroTocar';
         }
         desenhar();
     }
@@ -255,7 +258,7 @@
         raiz.classList.toggle('w-64', sim);
         elMinSeta.classList.toggle('rotate-180', !sim);
         btnMin.setAttribute('aria-expanded', !sim);
-        btnMin.setAttribute('aria-label', sim ? 'Mostrar o player' : 'Ocultar o player');
+        btnMin.setAttribute('aria-label', sim ? t('pl.mostrar') : t('pl.ocultar'));
         if (!guardar) return;
         try { localStorage.setItem(CHAVE_MIN, sim ? '1' : '0'); } catch (e) { /* vale só nesta visita */ }
     }
@@ -304,11 +307,17 @@
     audio.addEventListener('error', () => {
         if (!audio.getAttribute('src')) return;
         tocando = false;
-        aviso = 'Não foi possível carregar este arquivo.';
+        aviso = 'pl.erroCarregar';
         desenhar();
     });
 
     document.addEventListener('lista-audio:mudou', sincronizar);
+
+    // trocou o idioma: refaz os textos que o JS escreve (título, lista, tocar/pausar, mostrar/ocultar)
+    document.addEventListener('idioma:mudou', () => {
+        minimizar(elCorpo.classList.contains('hidden'), false);
+        desenhar();
+    });
 
     // translúcido só enquanto a biblioteca / salvos estão abertos
     raiz.classList.add('transition-opacity', 'duration-200');

@@ -21,28 +21,26 @@
         const [ano, mes, dia] = d.split('-').map(Number);
         if (!mes) return String(ano);
         const formato = dia ? { day: '2-digit', month: 'short', year: 'numeric' } : { month: 'short', year: 'numeric' };
-        return new Date(ano, mes - 1, dia || 1).toLocaleDateString('pt-BR', formato);
+        return new Date(ano, mes - 1, dia || 1).toLocaleDateString(window.I18N.local(), formato);
     }
 
     function cardNoticia(n) {
         const data = formatarData(n.data);
-        // sem foto (ou se ela falhar ao carregar), o card fica só com o texto
-        const foto = n.imagem
-            ? `<div class="relative aspect-video overflow-hidden">
-                   <img src="${esc(n.imagem)}" alt="" loading="lazy" referrerpolicy="no-referrer" class="size-full object-cover" onerror="this.parentElement.remove()">
-                   ${n.credito ? `<span class="credito-foto">${esc(n.credito)}</span>` : ''}
-               </div>`
-            : '';
+        // se a foto remota falhar, entra a capa ilustrada (imagemReserva)
+        const reserva = n.imagemReserva ? ` onerror="this.onerror=null;this.src='${esc(n.imagemReserva)}'"` : '';
+        const capa = n.imagem
+            ? `<img src="${esc(n.imagem)}" alt="" loading="lazy" referrerpolicy="no-referrer"${reserva} class="size-full object-cover">`
+            : `<div class="size-full" style="background:${COR_PROVISORIA}"></div>`;
+        const credito = n.credito ? `<span class="credito-foto">${esc(n.credito)}</span>` : '';
         const conteudo = `
-            ${foto}
-            <div class="flex flex-1 flex-col p-4">
+            <div class="relative aspect-video overflow-hidden">${capa}${credito}</div>
+            <div class="p-4">
                 <p class="text-xs text-stone-500">${esc(n.fonte)}${data ? ` · ${data}` : ''}</p>
                 <h3 class="mt-1 font-bold leading-snug">${esc(n.titulo)}</h3>
-                <p class="mt-2 flex-1 text-sm text-stone-600">${esc(n.resumo)}</p>
-                ${n.url ? '<p class="mt-3 text-sm font-semibold underline">Ler a notícia</p>' : ''}
+                <p class="mt-2 text-sm text-stone-600">${esc(n.resumo)}</p>
+                ${n.url ? `<p class="mt-3 text-sm font-semibold underline" data-i18n="noticias.ler">${window.I18N.t('noticias.ler')}</p>` : ''}
             </div>`;
-        // card em coluna: o resumo cresce e o "Ler a notícia" fica sempre rente à base, na mesma altura em todos os cards da linha
-        const classe = 'flex flex-col overflow-hidden rounded-2xl bg-white text-stone-900 shadow-md';
+        const classe = 'block overflow-hidden rounded-2xl bg-white text-stone-900 shadow-md';
         return n.url
             ? `<a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" class="${classe} hover:shadow-lg ${FOCO}">${conteudo}</a>`
             : `<article class="${classe}">${conteudo}</article>`;
@@ -55,9 +53,9 @@
         const ordem = [...NOTICIAS].sort((a, b) => chave(b).localeCompare(chave(a)));
         let mostradas = POR_PAGINA;
         secao.innerHTML = `
-            <h2 class="mb-4 text-3xl font-bold">Notícias</h2>
+            <h2 class="mb-4 text-3xl font-bold" data-i18n="noticias.titulo">${window.I18N.t('noticias.titulo')}</h2>
             <div class="grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-4"></div>
-            <button type="button" class="btn-mais ${FOCO}">Ver mais notícias</button>`;
+            <button type="button" class="btn-mais ${FOCO}" data-i18n="noticias.mais">${window.I18N.t('noticias.mais')}</button>`;
         const grade = secao.querySelector('div');
         const botao = secao.querySelector('button');
         const desenhar = () => {
@@ -105,20 +103,20 @@
             + (varios ? [SITES[0]] : []).map((s) => bannerSite(s, true)).join('');
 
         secao.innerHTML = `
-            <h2 class="mb-4 text-3xl font-bold">Sites</h2>
-            <div id="sites-carrossel" role="region" aria-roledescription="carrossel" aria-label="Sites recomendados"
+            <h2 class="mb-4 text-3xl font-bold" data-i18n="sites.titulo">${window.I18N.t('sites.titulo')}</h2>
+            <div id="sites-carrossel" role="region" aria-roledescription="carrossel" aria-label="${window.I18N.t('sites.aria')}" data-i18n-aria="sites.aria"
                 class="overflow-hidden bg-white text-stone-900 shadow-md">
                 <div id="sites-faixa" class="flex cursor-grab snap-x snap-mandatory overflow-x-auto select-none [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">${faixaHTML}</div>
                 <div class="flex items-center gap-4 border-t border-stone-300 px-6 py-4">
-                    <button type="button" id="sites-anterior" aria-label="Site anterior" class="${classeSetaSite} ${varios ? '' : 'invisible'}">${icone('esquerda', 'size-5')}</button>
+                    <button type="button" id="sites-anterior" aria-label="${window.I18N.t('sites.ant')}" data-i18n-aria="sites.ant" class="${classeSetaSite} ${varios ? '' : 'invisible'}">${icone('esquerda', 'size-5')}</button>
                     <a id="sites-nome" target="_blank" rel="noopener noreferrer" class="min-w-0 flex-1 rounded-lg px-2 text-center ${FOCO}">
                         <span id="sites-nome-texto" class="block truncate text-lg font-bold"></span>
                         <span id="sites-nome-descricao" class="block truncate text-sm text-stone-600"></span>
                     </a>
-                    <button type="button" id="sites-proximo" aria-label="Próximo site" class="${classeSetaSite} ${varios ? '' : 'invisible'}">${icone('direita', 'size-5')}</button>
+                    <button type="button" id="sites-proximo" aria-label="${window.I18N.t('sites.prox')}" data-i18n-aria="sites.prox" class="${classeSetaSite} ${varios ? '' : 'invisible'}">${icone('direita', 'size-5')}</button>
                 </div>
                 <div id="sites-pontos" class="flex items-center justify-center gap-2 border-t border-stone-300 px-6 py-4">
-                    ${varios ? SITES.map((s, i) => `<button type="button" data-ponto="${i}" aria-label="Ir para ${esc(s.nome)}" class="size-2.5 rounded-full bg-stone-300 cursor-pointer hover:bg-stone-400 ${FOCO}"></button>`).join('') : ''}
+                    ${varios ? SITES.map((s, i) => `<button type="button" data-ponto="${i}" aria-label="${esc(window.I18N.t('sites.ir', { x: s.nome }))}" data-i18n-aria="sites.ir" data-i18n-vars='${esc(JSON.stringify({ x: s.nome }))}' class="size-2.5 rounded-full bg-stone-300 cursor-pointer hover:bg-stone-400 ${FOCO}"></button>`).join('') : ''}
                 </div>
             </div>`;
 
@@ -143,7 +141,7 @@
             mostrado = i;
             const s = SITES[i];
             nome.href = s.url;
-            nome.setAttribute('aria-label', `Abrir ${s.nome}`);
+            nome.setAttribute('aria-label', window.I18N.t('sites.abrir', { x: s.nome }));
             nomeTexto.textContent = s.nome;
             nomeDescricao.textContent = s.descricao || '';
             pontos.forEach((ponto, k) => {
@@ -263,5 +261,7 @@
     }
 
     desenharNoticias();
+    // trocou o idioma: refaz as notícias (as datas mudam de formato)
+    document.addEventListener('idioma:mudou', desenharNoticias);
     desenharSites();
 })();

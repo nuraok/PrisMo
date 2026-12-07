@@ -18,21 +18,21 @@
     <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="vhs" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r"/><feOffset in="r" dx="-3" result="ro"/><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0" result="gb"/><feOffset in="gb" dx="3" result="gbo"/><feBlend in="ro" in2="gbo" mode="screen"/></filter></svg>
     <header class="topo" id="topo">
         <a class="marca font-zunero" href="#inicio">PrisMo</a>
-        <nav id="sumario" class="nav" aria-label="Seções do portal">
-            <div class="nav-item"><a href="#mapa">Mapa</a></div>
-            <div class="nav-item"><a href="#biblioteca" data-modal="biblioteca">Biblioteca</a></div>
-            <div class="nav-item"><a href="#salvos" data-modal="salvos">Salvos</a></div>
-            <div class="nav-item"><a href="#noticias">Notícias</a></div>
-            <div class="nav-item"><a href="#sites">Sites</a></div>
+        <nav id="sumario" class="nav" aria-label="Seções do portal" data-i18n-aria="nav.aria">
+            <div class="nav-item"><a href="#mapa" data-i18n="nav.mapa">Mapa</a></div>
+            <div class="nav-item"><a href="#biblioteca" data-modal="biblioteca" data-i18n="nav.biblioteca">Biblioteca</a></div>
+            <div class="nav-item"><a href="#salvos" data-modal="salvos" data-i18n="nav.salvos">Salvos</a></div>
+            <div class="nav-item"><a href="#noticias" data-i18n="nav.noticias">Notícias</a></div>
+            <div class="nav-item"><a href="#sites" data-i18n="nav.sites">Sites</a></div>
         </nav>
         <div class="busca-wrap">
-            <input type="text" id="busca" class="busca-input" autocomplete="off" aria-label="Buscar no portal por título, tipo, região ou categoria" placeholder="Buscar no portal">
+            <input type="text" id="busca" class="busca-input" autocomplete="off" aria-label="Buscar no portal por título, tipo, região ou categoria" data-i18n-aria="busca.aria" placeholder="Buscar no portal" data-i18n-ph="busca.ph">
             <!-- recomendados e resultados: só aparecem ao digitar ou ao clicar num estado do mapa -->
             <div id="busca-area" class="busca-area h-40 hidden">
                 <div id="busca-blocos-caixa" class="relative min-w-0 flex-1">
                     <div id="busca-blocos" aria-live="polite" class="h-full rounded-2xl bg-white p-2.5 text-stone-900 shadow-xl"></div>
                 </div>
-                <div id="busca-sugestoes" role="listbox" aria-label="Sugestões" class="hidden w-[38%] shrink-0 overflow-y-auto rounded-2xl bg-white p-1.5 text-stone-900 shadow-xl"></div>
+                <div id="busca-sugestoes" role="listbox" aria-label="Sugestões" data-i18n-aria="busca.sugestoes" class="hidden w-[38%] shrink-0 overflow-y-auto rounded-2xl bg-white p-1.5 text-stone-900 shadow-xl"></div>
             </div>
         </div>
         <div class="config-wrap">
@@ -48,20 +48,20 @@
 
     <!-- banner -->
     <!-- composição do banner: "hero--espelhado" (foto espelhada, texto à esquerda) ou "hero--direita" (foto original, texto à direita) -->
-    <section class="hero hero--espelhado" id="inicio" aria-label="Apresentação">
+    <section class="hero hero--espelhado" id="inicio" aria-label="Apresentação" data-i18n-aria="hero.aria">
         <div class="hero-foto" role="presentation"></div>
         <div class="hero-conteudo">
             <h1 class="font-among">PrisMo</h1>
             <div class="hero-texto">
-                <p class="hero-sub">Projeto Acervo Brasileiro</p>
-                <p class="hero-frase">Explore, descubra e libere a criatividade</p>
+                <p class="hero-sub" data-i18n="hero.sub">Projeto Acervo Brasileiro</p>
+                <p class="hero-frase" data-i18n="hero.frase">Explore, descubra e libere a criatividade</p>
             </div>
         </div>
     </section>
 
     <main class="principal">
         <div id="primeira-tela" class="mapa-secao revelar">
-            <h2 class="secao-titulo">Mapa</h2>
+            <h2 class="secao-titulo" data-i18n="mapa.titulo">Mapa</h2>
             <div class="mapa-corpo">
             <div id="mapa" class="relative cursor-none [&_path]:cursor-none! max-w-full aspect-[307.5/280.6] shrink-0 shadow-md rounded-2xl">
                 <svg class="rosa" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="38" r="20" stroke-width="1.5"/><path d="M32 8l9 30H23z" fill="currentColor"/><path d="M32 38v20" stroke-width="1.5"/><text x="32" y="6" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" stroke="none" font-family="sans-serif">N</text></svg>
@@ -72,7 +72,7 @@
         </div>
         <div id="noticias"></div>
         <div id="sites"></div>
-        <footer class="rodape">PrisMo — PAB, Projeto Acervo Brasileiro</footer>
+        <footer class="rodape" data-i18n="rodape">Prismo — PAB, Projeto Acervo Brasileiro · versão beta.</footer>
     </main>
     <!-- modal: biblioteca / salvos (cobre o container e a coluna da direita) -->
     <div id="modal-overlay" class="hidden fixed top-20 left-70 right-0 bottom-0 z-5 p-3 bg-black/65">
@@ -82,7 +82,7 @@
                 <h2 id="modal-titulo" class="shrink-0 text-2xl font-bold"></h2>
                 <span id="modal-contagem" class="shrink-0 text-sm text-white/70"></span>
                 <div id="modal-filtros" class="ml-2 flex min-w-0 flex-1 flex-wrap items-center gap-2"></div>
-                <button type="button" id="modal-fechar" aria-label="Fechar"
+                <button type="button" id="modal-fechar" aria-label="Fechar" data-i18n-aria="modal.fechar"
                     class="size-10 shrink-0 grid place-items-center rounded-full bg-white/20 hover:bg-white/30 cursor-pointer focus-visible:outline-3 focus-visible:outline-yellow-400 focus-visible:outline-offset-2"></button>
             </div>
             <div id="modal-corpo" tabindex="-1" class="flex-1 overflow-y-auto px-6 pt-1 pb-6 focus:outline-none"></div>
@@ -90,6 +90,7 @@
     </div>
     <!--  -->
     <script src="java/configb.js"></script>
+    <script src="java/i18n.js"></script>
     <script src="java/sumario.js"></script>
     <script src="java/mapa.js"></script>
     <script src="java/biblioteca.js"></script>

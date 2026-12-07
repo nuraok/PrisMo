@@ -58,11 +58,11 @@ const conteudos = [
     {
         id: "chico-buarque",
         titulo: "Chico Buarque",
-        tipo: "video",
+        tipo: "audio",
         regiao: "Sudeste",
         estado: "RJ",
         categorias: [CAT.musica],
-        midia: { capa: "./assets/imgs/biblioteca/chico-buarque.jpg", src: null, audio: null, video: "https://www.youtube.com/watch?v=RzlniinsBeY&list=RDRzlniinsBeY&start_radio=1" },
+        midia: { capa: "assets/imgs/biblioteca/chico-buarque.jpg", src: null, audio: null, video: null },
         descricao: "Compositor, cantor e escritor carioca. De “Construção” a “Cálice”, as letras dele viraram retrato do Brasil."
     },
     {
@@ -4166,7 +4166,7 @@ const conteudos = [
         regiao: "Norte",
         estado: "TO",
         categorias: [CAT.moda, CAT.artes, CAT.afro],
-        midia: { capa: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAq8s_TKlm2R-9a0_BHuPUOhv_rb_1wUAu510Iuf5QzBk7dMBJ5PqxOiA&s=10", src: "https://s2-g1.glbimg.com/tlZ10SBpUzQIYfdEsOlAR92mc7Y=/0x0:1280x960/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/g/9/I6ccaoQrGMDxjlHoxxuQ/whatsapp-image-2023-09-18-at-17.18.01.jpeg", audio: null, video: null },
+        midia: { capa: "assets/imgs/biblioteca/capim-dourado.jpg", src: null, audio: null, video: null },
         descricao: "Artesanato de fios do capim dourado do Jalapão (TO), costurado em bolsas, pulseiras e brincos pela comunidade quilombola de Mumbuca."
     },
     {
@@ -4976,7 +4976,7 @@ const conteudos = [
         regiao: "Sudeste",
         estado: "RJ",
         categorias: [CAT.memes],
-        midia: { capa: "https://s2-g1.glbimg.com/qB0vN4b2o54s31SSlbaBy6tOshY=/280x0:600x201/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/W/H/DhBMAwTmutuvPLaqdZJw/nazare.png", src: null, audio: null, video: "https://www.youtube.com/watch?v=X5Rqn8Js7Lc" },
+        midia: { capa: "assets/imgs/biblioteca/nazare-confusa.jpg", src: null, audio: null, video: null },
         descricao: "Cena de Renata Sorrah como Nazaré, em Senhora do Destino, com fórmulas matemáticas flutuando na tela, usada para mostrar confusão."
     },
     {
@@ -4998,15 +4998,5 @@ const conteudos = [
         categorias: [CAT.memes],
         midia: { capa: "assets/imgs/biblioteca/cala-a-boca-galvao.jpg", src: null, audio: null, video: null },
         descricao: "Frase que viralizou na Copa do Mundo de 2010, quando internautas brincaram com a narração de Galvão Bueno."
-    },
-    {
-    id: "guibra",
-        titulo: "Guilherme Henrique Braga Carvalho",
-        tipo: "foto",
-        regiao: "sudeste",
-        estado: "SP",
-        categorias: [CAT.pessoas],
-        midia: { capa: "assets/imgs/guibra.png", src: "assets/imgs/guibracont1.jpeg", audio: null, video: null },
-        descricao: "Guilherme Henrique Braga Carvalho é um estudante e destaque olímpico da rede municipal de ensino de Caraguatatuba (SP), representando a EMEF Professora Maria Aparecida de Carvalho. Bicampeão nacional com Medalha de Ouro na OBMEP (2023 e 2025) e medalhista de Prata (2024), também integra o Programa de Iniciação Científica Jr. (PIC/CNPq).."
     }
 ];

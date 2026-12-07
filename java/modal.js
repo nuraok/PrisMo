@@ -14,7 +14,8 @@
 //   player e pela busca.
 // ============================================================
 (() => {
-    const { icone, capaHTML, esc, ROTULOS, FOCO, salvos, achar, ORDEM_TIPOS, pesquisar, CATEGORIAS, regiaoDe } = window.BP;
+    const { icone, capaHTML, esc, ROTULOS, FOCO, salvos, achar, ORDEM_TIPOS, pesquisar, CATEGORIAS, regiaoNome, catNome, categoriasTexto } = window.BP;
+    const t = window.I18N.t;
 
     const overlay = document.getElementById('modal-overlay');
     const titulo = document.getElementById('modal-titulo');
@@ -32,12 +33,16 @@
             ${opcoes.map(([valor, texto]) => `<option value="${esc(valor)}">${esc(texto)}</option>`).join('')}
         </select>`;
 
-    filtros.innerHTML =
-        seletor('filtro-tipo', 'Filtrar por tipo', 'Todos os tipos', ORDEM_TIPOS.map((t) => [t, ROTULOS[t]])) +
-        seletor('filtro-categoria', 'Filtrar por categoria', 'Todas as categorias', CATEGORIAS.map((c) => [c, c]));
+    // (o valor de cada opção continua em português, que é como os dados guardam; só o texto muda)
+    function montarFiltros() {
+        filtros.innerHTML =
+            seletor('filtro-tipo', t('filtro.tipo'), t('filtro.tipos'), ORDEM_TIPOS.map((tp) => [tp, ROTULOS[tp]])) +
+            seletor('filtro-categoria', t('filtro.cat'), t('filtro.cats'), CATEGORIAS.map((c) => [c, catNome(c)]));
+    }
+    montarFiltros();
 
-    const filtroTipo = filtros.querySelector('#filtro-tipo');
-    const filtroCategoria = filtros.querySelector('#filtro-categoria');
+    let filtroTipo = filtros.querySelector('#filtro-tipo');
+    let filtroCategoria = filtros.querySelector('#filtro-categoria');
 
     // ---------- peças dos cards ----------
     const classeSalvar = (ativo) =>
@@ -47,7 +52,7 @@
     const botaoSalvar = (id) => {
         const ativo = salvos.tem(id);
         return `<button type="button" class="${classeSalvar(ativo)}" data-salvar="${esc(id)}"
-            aria-pressed="${ativo}" aria-label="${ativo ? 'Remover dos salvos' : 'Salvar'}">${icone('salvar')}</button>`;
+            aria-pressed="${ativo}" aria-label="${ativo ? t('remSalvo') : t('salvar')}">${icone('salvar')}</button>`;
     };
 
     const selo = (item) =>
@@ -73,7 +78,7 @@
 
     // ---------- telas ----------
     function telaBiblioteca(itens) {
-        if (itens.length === 0) return vazio('Nenhum conteúdo encontrado.');
+        if (itens.length === 0) return vazio(t('vazio.biblioteca'));
         const cards = itens.map((item) => `
             <article class="break-inside-avoid mb-4 bg-white text-stone-900 rounded-2xl overflow-hidden cursor-pointer" data-id="${esc(item.id)}">
                 <div class="relative">
@@ -83,7 +88,7 @@
                 </div>
                 <div class="px-3.5 pt-2.5 pb-3.5">
                     <h3 class="font-bold">${esc(item.titulo)}</h3>
-                    <p class="mt-0.5 text-sm text-stone-600">${esc(regiaoDe(item))} — ${esc(item.categorias.join(' · '))}</p>
+                    <p class="mt-0.5 text-sm text-stone-600">${esc(regiaoNome(item))} — ${esc(categoriasTexto(item))}</p>
                 </div>
             </article>`).join('');
         return `<div class="columns-3xs gap-4">${cards}</div>`;
@@ -92,8 +97,8 @@
     function telaSalvos(itens) {
         if (itens.length === 0) {
             return conteudos.some((c) => salvos.tem(c.id))
-                ? vazio('Nenhum item salvo combina com a busca.')
-                : vazio('Você ainda não salvou nada. Abra a biblioteca e toque no marcador de um conteúdo para guardá-lo aqui.');
+                ? vazio(t('vazio.salvosBusca'))
+                : vazio(t('vazio.salvos'));
         }
         const quadrados = itens.map((item) => `
             <article class="relative aspect-square rounded-2xl overflow-hidden bg-white cursor-pointer" data-id="${esc(item.id)}" title="${esc(item.titulo)}">
@@ -107,12 +112,12 @@
 
     const TELAS = {
         biblioteca: {
-            nome: 'Biblioteca',
+            nome: () => t('nav.biblioteca'),
             lista: () => ordemBiblioteca,
             desenhar: telaBiblioteca
         },
         salvos: {
-            nome: 'Salvos',
+            nome: () => t('nav.salvos'),
             lista: () => conteudos.filter((c) => salvos.tem(c.id)),
             desenhar: telaSalvos
         }
@@ -134,7 +139,7 @@
 
     function desenhar() {
         const itens = itensDaTela();
-        titulo.textContent = TELAS[telaAtual].nome;
+        titulo.textContent = TELAS[telaAtual].nome();
         contagem.textContent = `(${itens.length})`;
         corpo.innerHTML = TELAS[telaAtual].desenhar(itens);
     }
@@ -246,8 +251,22 @@
         corpo.querySelectorAll(`[data-salvar="${CSS.escape(e.detail.id)}"]`).forEach((botao) => {
             botao.className = classeSalvar(ativo);
             botao.setAttribute('aria-pressed', ativo);
-            botao.setAttribute('aria-label', ativo ? 'Remover dos salvos' : 'Salvar');
+            botao.setAttribute('aria-label', ativo ? t('remSalvo') : t('salvar'));
         });
+    });
+
+    // trocou o idioma: refaz os filtros (mantendo a escolha) e a tela aberta
+    document.addEventListener('idioma:mudou', () => {
+        const tipo = filtroTipo.value, categoria = filtroCategoria.value;
+        montarFiltros();
+        filtroTipo = filtros.querySelector('#filtro-tipo');
+        filtroCategoria = filtros.querySelector('#filtro-categoria');
+        filtroTipo.value = tipo;
+        filtroCategoria.value = categoria;
+        if (!estaAberto()) return;
+        const rolagem = corpo.scrollTop;
+        desenhar();
+        corpo.scrollTop = rolagem;
     });
 
     // usado pela busca (busca.js): abre a biblioteca já filtrada pelo texto do header

@@ -20,6 +20,7 @@
 // "Animações reduzidas" (o carrossel de sites para de trocar sozinho).
 // ============================================================
 (() => {
+    const t = (chave, vars) => window.I18N.t(chave, vars);   // i18n.js (só é chamado depois do carregamento)
     const botao = document.getElementById('configb');
     const menu = document.getElementById('configm');
     const painel = document.getElementById('panelmodal');
@@ -29,7 +30,8 @@
         idioma: {
             rotulo: 'Idioma',
             padrao: 'pt-BR',
-            opcoes: [['pt-BR', 'Português (Brasil)'], ['en', 'English']]
+            opcoes: [['pt-BR', 'Português (Brasil)'], ['en', 'English']],    // nomes de idioma ficam na própria língua
+            nativo: true
         },
         tema: {
             rotulo: 'Tema',
@@ -110,7 +112,7 @@
     // ---------- menu e retângulo cinza ----------
     let grupoAberto = null;       // 'leng' | 'colormode' | 'acess' | null
 
-    botao.setAttribute('aria-label', 'Configurações');
+    botao.setAttribute('data-i18n-aria', 'cfg.aria');       // i18n.js troca o texto (e refaz ao mudar o idioma)
     botao.setAttribute('aria-haspopup', 'true');
     botao.setAttribute('aria-expanded', 'false');
     botao.classList.add('rounded-b-xl');          // fechado: cantos de baixo arredondados
@@ -120,22 +122,21 @@
         sub.setAttribute('aria-controls', 'panelmodal');
         sub.setAttribute('aria-expanded', 'false');
     });
-    const nomes = { leng: 'Idioma', colormode: 'Tema', acess: 'Acessibilidade' };
-    subBotoes.forEach((sub) => sub.setAttribute('aria-label', nomes[sub.id]));
+    subBotoes.forEach((sub) => sub.setAttribute('data-i18n-aria', 'cfg.' + sub.id));
 
     painel.setAttribute('role', 'region');
 
     function desenharPainel(id) {
         const grupo = GRUPOS[id];
-        painel.setAttribute('aria-label', grupo.titulo);
-        painel.innerHTML = `<h3 class="text-lg font-bold">${grupo.titulo}</h3>` + grupo.campos.map((chave) => {
+        painel.setAttribute('aria-label', t('cfg.' + id));
+        painel.innerHTML = `<h3 class="text-lg font-bold">${t('cfg.' + id)}</h3>` + grupo.campos.map((chave) => {
             const campo = CAMPOS[chave];
             return `
                 <label class="block text-sm font-semibold">
-                    <span>${campo.rotulo}</span>
+                    <span>${t('cfg.' + chave)}</span>
                     <select data-config="${chave}"
                         class="mt-1 block w-full rounded-lg bg-white px-3 py-2 text-base font-normal text-stone-900 cursor-pointer">
-                        ${campo.opcoes.map(([valor, texto]) => `<option value="${valor}"${config[chave] === valor ? ' selected' : ''}>${texto}</option>`).join('')}
+                        ${campo.opcoes.map(([valor, texto]) => `<option value="${valor}"${config[chave] === valor ? ' selected' : ''}>${campo.nativo ? texto : t(`cfg.${chave}.${valor}`)}</option>`).join('')}
                     </select>
                 </label>`;
         }).join('');
@@ -211,6 +212,18 @@
     painel.addEventListener('change', (e) => {
         const campo = e.target.closest('[data-config]');
         if (campo) definir(campo.dataset.config, campo.value);
+    });
+
+    // trocou o idioma: refaz os textos do menu e do painel aberto (mantém o foco no seletor)
+    document.addEventListener('idioma:mudou', () => {
+        if (!grupoAberto) return;
+        const tinhaFoco = painel.contains(document.activeElement);
+        desenharPainel(grupoAberto);
+        if (tinhaFoco) {
+            const sel = painel.querySelector('select');
+            if (sel) sel.focus();
+        }
+        ajustarCantos();
     });
 
     // clicar fora fecha tudo

@@ -25,6 +25,7 @@
     const blocos = document.getElementById('busca-blocos');
     const sugestoes = document.getElementById('busca-sugestoes');
     const { esc, norm, quadrado, ORDEM_TIPOS, ROTULOS, FOCO, pesquisar, tipoExato } = window.BP;
+    const t = window.I18N.t;
 
     // ---------- busca ----------
     function buscar(texto) {
@@ -40,18 +41,19 @@
     }
 
     // ---------- autocompletar ----------
-    const VOCABULARIO = [
-        ...ORDEM_TIPOS.map((t) => ROTULOS[t]),
-        ...Object.keys(CORES_REGIAO),
-        ...(conteudos.some((c) => !c.regiao) ? [window.BP.REGIAO_NACIONAL] : []),
-        ...window.BP.CATEGORIAS,
+    // montado na hora de sugerir, para acompanhar o idioma (os títulos ficam como estão nos dados)
+    const vocabulario = () => [
+        ...ORDEM_TIPOS.map((tp) => ROTULOS[tp]),
+        ...Object.keys(CORES_REGIAO).map(window.I18N.regiao),
+        ...(conteudos.some((c) => !c.regiao) ? [window.I18N.regiao(window.BP.REGIAO_NACIONAL)] : []),
+        ...window.BP.CATEGORIAS.map(window.BP.catNome),
         ...conteudos.map((i) => i.titulo)
     ];
 
     function sugerir(texto) {
         const q = norm(texto);
         if (!q) return [];
-        return VOCABULARIO
+        return vocabulario()
             .filter((v) => norm(v).includes(q) && norm(v) !== q)
             .sort((a, b) => Number(!norm(a).startsWith(q)) - Number(!norm(b).startsWith(q)))
             .slice(0, 8);
@@ -72,7 +74,10 @@
     let aberto = true;         // o autocompletar pode aparecer (Esc / clicar fora fecham)
     let emModal = false;       // biblioteca / salvos abertos: o input filtra o modal
     let porMapa = false;       // painel aberto por um clique no mapa
-    const placeholderOriginal = input.placeholder;
+    // texto do campo de busca conforme onde o usuário está (portal, biblioteca ou salvos)
+    let telaModal = null;
+    const placeholderAtual = () => !emModal ? t('busca.ph')
+        : telaModal === 'salvos' ? t('busca.ph.salvos') : t('busca.ph.biblioteca');
 
     // ---------- desenho ----------
     const acao = (atributo, texto) =>
@@ -86,20 +91,20 @@
 
         const rec = r.modo === 'recomendados';
         const rotulo = rec ? window.BP.recomendados.rotulo()
-            : r.modo === 'tipo' ? `Todos: ${ROTULOS[r.itens[0].tipo]}`
-            : 'Resultados';
+            : r.modo === 'tipo' ? t('busca.todosTipo', { tipo: ROTULOS[r.itens[0].tipo] })
+            : t('busca.resultados');
 
         const acoes = [];
         if (rec) {
-            if (window.BP.recomendados.temEstado()) acoes.push(acao('data-limpar', 'Limpar seleção'));
-            acoes.push(acao('data-ver-todos', 'Ver toda a biblioteca'));
+            if (window.BP.recomendados.temEstado()) acoes.push(acao('data-limpar', t('busca.limpar')));
+            acoes.push(acao('data-ver-todos', t('busca.verBiblioteca')));
         } else if (r.itens.length > r.mostrados.length) {
-            acoes.push(acao('data-ver-todos', `Ver todos os ${r.itens.length} resultados`));
+            acoes.push(acao('data-ver-todos', t('busca.verTodos', { n: r.itens.length })));
         }
 
         const corpo = r.mostrados.length
             ? `<div class="flex gap-2 overflow-x-auto">${r.mostrados.map((i) => quadrado(i, { regiao: rec, tamanho: 'h-28 min-w-24 max-w-32 flex-1' })).join('')}</div>`
-            : `<p class="py-8 text-center text-sm text-stone-600">Nada encontrado para “${esc(texto.trim())}”.</p>`;
+            : `<p class="py-8 text-center text-sm text-stone-600">${esc(t('busca.nada', { q: texto.trim() }))}</p>`;
 
         blocos.innerHTML = `
             <div class="mb-1.5 flex items-baseline justify-between gap-3 text-xs">
@@ -246,9 +251,15 @@
     // entrou/saiu da biblioteca ou dos salvos
     document.addEventListener('modal:mudou', (e) => {
         emModal = e.detail.aberto;
-        input.placeholder = !emModal ? placeholderOriginal
-            : e.detail.tela === 'salvos' ? 'Buscar nos salvos' : 'Buscar na biblioteca';
+        telaModal = e.detail.tela;
+        input.placeholder = placeholderAtual();
         aberto = false;
+        atualizar();
+    });
+
+    // trocou o idioma: refaz placeholder, blocos e sugestões
+    document.addEventListener('idioma:mudou', () => {
+        input.placeholder = placeholderAtual();
         atualizar();
     });
 

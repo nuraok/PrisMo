@@ -71,11 +71,12 @@
     let itens = [];
 
     function rotulo() {
-        if (!ufAtual) return 'Recomendados';
+        const t = window.I18N.t;
+        if (!ufAtual) return t('rec.titulo');
         const estado = estadosBrasil[ufAtual];
         return conteudos.some((c) => c.estado === ufAtual)
-            ? `Recomendados para ${estado.nome}`
-            : `Ainda não há conteúdo de ${estado.nome}. Mostrando ${estado.regiao} e outros destaques`;
+            ? t('rec.para', { estado: estado.nome })
+            : t('rec.vazio', { estado: estado.nome, regiao: window.I18N.regiao(estado.regiao) });
     }
 
     function sortear(origem) {

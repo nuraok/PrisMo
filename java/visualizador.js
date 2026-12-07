@@ -17,6 +17,7 @@
 // ============================================================
 (() => {
     const { icone, capaHTML, esc, ROTULOS, FOCO, youtubeId } = window.BP;
+    const t = window.I18N.t;
 
     // ---------- estrutura ----------
     const raiz = document.createElement('div');
@@ -27,14 +28,14 @@
     raiz.setAttribute('aria-modal', 'true');
     raiz.setAttribute('aria-labelledby', 'visualizador-titulo');
     raiz.innerHTML = `
-        <button type="button" id="visualizador-fechar" aria-label="Fechar"
+        <button type="button" id="visualizador-fechar" aria-label="${t('modal.fechar')}" data-i18n-aria="modal.fechar"
             class="absolute top-4 left-4 z-10 size-11 grid place-items-center rounded-full bg-white/15 text-white hover:bg-white/25 cursor-pointer ${FOCO}">${icone('fechar', 'size-5')}</button>
         <div class="flex size-full" data-fecha>
             <div class="relative min-w-0 flex-1" data-fecha>
-                <button type="button" id="visualizador-anterior" aria-label="Conteúdo anterior"
+                <button type="button" id="visualizador-anterior" aria-label="${t('vis.anterior')}" data-i18n-aria="vis.anterior"
                     class="hidden absolute left-4 top-1/2 z-10 size-12 -translate-y-1/2 place-items-center rounded-full bg-white/15 text-white hover:bg-white/25 cursor-pointer ${FOCO}">${icone('esquerda', 'size-6')}</button>
                 <div id="visualizador-conteudo" data-fecha class="flex size-full flex-col items-center justify-center p-16"></div>
-                <button type="button" id="visualizador-proximo" aria-label="Próximo conteúdo"
+                <button type="button" id="visualizador-proximo" aria-label="${t('vis.proximo')}" data-i18n-aria="vis.proximo"
                     class="hidden absolute right-4 top-1/2 z-10 size-12 -translate-y-1/2 place-items-center rounded-full bg-white/15 text-white hover:bg-white/25 cursor-pointer ${FOCO}">${icone('direita', 'size-6')}</button>
             </div>
             <aside id="visualizador-info" class="w-80 shrink-0 m-3 rounded-3xl bg-white text-stone-900 p-6 overflow-y-auto"></aside>
@@ -62,7 +63,7 @@
             const src = m.src || m.capa;
             return src
                 ? `<img src="${esc(src)}" alt="${esc(item.titulo)}" class="max-h-[80vh] max-w-full object-contain rounded-xl shadow-2xl">`
-                : placeholder(item, 'aspect-square') + nota('Imagem ainda não adicionada.');
+                : placeholder(item, 'aspect-square') + nota(t('vis.semFoto'));
         }
 
         const yt = youtubeId(item.tipo === 'video' ? (m.video || m.src) : (m.audio || m.src));
@@ -76,13 +77,13 @@
             const src = m.video || m.src;
             return src
                 ? `<video src="${esc(src)}" ${m.capa ? `poster="${esc(m.capa)}"` : ''} controls class="max-h-[80vh] max-w-full rounded-xl bg-black shadow-2xl"></video>`
-                : placeholder(item, 'aspect-video') + nota('Vídeo ainda não adicionado.');
+                : placeholder(item, 'aspect-video') + nota(t('vis.semVideo'));
         }
 
         // áudio
         const src = m.audio || m.src;
         return `<div class="relative size-72 rounded-3xl overflow-hidden shadow-2xl">${capaHTML(item, true)}</div>`
-            + (src ? `<audio src="${esc(src)}" controls class="mt-6 w-full max-w-md"></audio>` : nota('Áudio ainda não adicionado.'));
+            + (src ? `<audio src="${esc(src)}" controls class="mt-6 w-full max-w-md"></audio>` : nota(t('vis.semAudio')));
     }
 
     // ---------- informações ----------
@@ -95,19 +96,19 @@
         return `
             <span class="inline-flex items-center gap-1.5 rounded-full bg-stone-900 px-2.5 py-1 text-xs text-white">${icone(item.tipo)}${ROTULOS[item.tipo]}</span>
             <h2 id="visualizador-titulo" class="mt-3 text-2xl font-bold">${esc(item.titulo)}</h2>
-            <p class="mt-1 text-sm text-stone-600">${esc(window.BP.regiaoDe(item))}${estado ? ` — ${esc(estado.nome)}` : ''}</p>
-            <p class="text-sm text-stone-600">${esc(item.categorias.join(' · '))}</p>
-            <p class="mt-4 leading-relaxed">${esc(item.descricao)}</p>
+            <p class="mt-1 text-sm text-stone-600">${esc(window.BP.regiaoNome(item))}${estado ? ` — ${esc(estado.nome)}` : ''}</p>
+            <p class="text-sm text-stone-600">${esc(window.BP.categoriasTexto(item))}</p>
+            <p class="mt-4 leading-relaxed">${esc(window.I18N.campo(item, 'descricao'))}</p>
             <button type="button" data-salvar-visualizador aria-pressed="${salvo}"
                 class="mt-6 flex w-full items-center justify-center gap-2 rounded-xl py-2.5 font-semibold cursor-pointer ${FOCO} ${salvo ? 'bg-yellow-400 text-black [&_svg]:fill-current' : 'bg-stone-900 text-white hover:bg-black'}">
-                ${icone('salvar')}<span>${salvo ? 'Salvo' : 'Salvar'}</span>
+                ${icone('salvar')}<span>${salvo ? t('vis.salvo') : t('salvar')}</span>
             </button>
             ${temSom(item) ? `
             <button type="button" data-lista-visualizador aria-pressed="${naLista}"
                 class="mt-3 flex w-full items-center justify-center gap-2 rounded-xl py-2.5 font-semibold cursor-pointer ${FOCO} ${naLista ? 'bg-violet-600 text-white hover:bg-violet-700' : 'bg-stone-100 text-stone-900 hover:bg-stone-200'}">
-                ${icone('lista')}<span>${naLista ? 'Remover da lista de áudio' : 'Adicionar à lista de áudio'}</span>
+                ${icone('lista')}<span>${naLista ? t('vis.remLista') : t('vis.addLista')}</span>
             </button>
-            <p class="mt-2 text-center text-xs text-stone-500">${total} ${total === 1 ? 'item' : 'itens'} na lista de áudio</p>` : ''}`;
+            <p class="mt-2 text-center text-xs text-stone-500">${total === 1 ? t('vis.itens.um') : t('vis.itens.n', { n: total })}</p>` : ''}`;
     }
 
     // ---------- abrir / fechar ----------
@@ -162,6 +163,11 @@
     }
 
     // ---------- eventos ----------
+    // trocou o idioma: refaz o painel aberto (o conteúdo, como o vídeo, não é reiniciado)
+    document.addEventListener('idioma:mudou', () => {
+        if (estaAberto() && itemAtual) areaInfo.innerHTML = infoHTML(itemAtual);
+    });
+
     // detail = { item, lista }  (ou o próprio item, sem lista)
     document.addEventListener('conteudo:abrir', (e) => {
         const d = e.detail || {};
