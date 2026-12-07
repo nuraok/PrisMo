@@ -120,7 +120,7 @@
         caixa.classList.toggle('hidden', emModal);
         area.classList.toggle('h-40', !emModal);              // altura fixa só com os blocos à mostra
         area.classList.toggle('items-start', emModal);
-        area.classList.toggle('hidden', !(emModal ? visivel : (input.value.trim() !== '' || porMapa)));
+        area.classList.toggle('hidden', !(emModal ? visivel : (input.value.trim() !== '' || (porMapa && conteudos.length > 0))));   // sem conteúdo, o mapa não abre o painel
         area.classList.toggle('busca-area--modal', emModal);
         sugestoes.classList.toggle('w-full', emModal);
         sugestoes.classList.toggle('max-h-72', emModal);

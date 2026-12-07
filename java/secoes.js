@@ -2,42 +2,47 @@
 // secoes.js — desenha as seções do container: Notícias e Sites
 // depende de: noticias.js (NOTICIAS), sites.js (SITES), mapa.js (CORES_REGIAO), comum.js
 //
-//  • Notícias: a cada visita sorteia algumas da lista (QUANTIDADE_NOTICIAS).
+//  • Notícias: as mais recentes primeiro, POR_PAGINA de cada vez, com o botão "Ver mais notícias".
 //  • Sites: carrossel de um site por vez, em loop: troca sozinho, com setas, pontinhos e
 //    arrastando com o mouse. Respeita a configuração "Animações reduzidas" (window.CONFIG).
 // ============================================================
 (() => {
     const { esc, FOCO, icone } = window.BP;
 
-    const QUANTIDADE_NOTICIAS = 4;
 
-    const embaralhar = (lista) => {
-        const a = [...lista];
-        for (let i = a.length - 1; i > 0; i--) {
-            const j = Math.floor(Math.random() * (i + 1));
-            [a[i], a[j]] = [a[j], a[i]];
-        }
-        return a;
-    };
 
     // ---------- Notícias ----------
+    // As mais recentes primeiro; o botão "Ver mais notícias" mostra POR_PAGINA a mais.
+    const POR_PAGINA = 8;
+
+    // data: "AAAA-MM-DD", "AAAA-MM" ou "AAAA" (quando o dia não é conhecido)
+    function formatarData(d) {
+        if (!d) return '';
+        const [ano, mes, dia] = d.split('-').map(Number);
+        if (!mes) return String(ano);
+        const formato = dia ? { day: '2-digit', month: 'short', year: 'numeric' } : { month: 'short', year: 'numeric' };
+        return new Date(ano, mes - 1, dia || 1).toLocaleDateString('pt-BR', formato);
+    }
+
     function cardNoticia(n) {
-        const cor = COR_PROVISORIA;
-        const data = n.data
-            ? new Date(`${n.data}T00:00:00`).toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' })
+        const data = formatarData(n.data);
+        // sem foto (ou se ela falhar ao carregar), o card fica só com o texto
+        const foto = n.imagem
+            ? `<div class="relative aspect-video overflow-hidden">
+                   <img src="${esc(n.imagem)}" alt="" loading="lazy" referrerpolicy="no-referrer" class="size-full object-cover" onerror="this.parentElement.remove()">
+                   ${n.credito ? `<span class="credito-foto">${esc(n.credito)}</span>` : ''}
+               </div>`
             : '';
-        const capa = n.imagem
-            ? `<img src="${esc(n.imagem)}" alt="" loading="lazy" class="size-full object-cover">`
-            : `<div class="size-full" style="background:${cor}"></div>`;
         const conteudo = `
-            <div class="aspect-video overflow-hidden">${capa}</div>
-            <div class="p-4">
+            ${foto}
+            <div class="flex flex-1 flex-col p-4">
                 <p class="text-xs text-stone-500">${esc(n.fonte)}${data ? ` · ${data}` : ''}</p>
                 <h3 class="mt-1 font-bold leading-snug">${esc(n.titulo)}</h3>
-                <p class="mt-2 text-sm text-stone-600">${esc(n.resumo)}</p>
+                <p class="mt-2 flex-1 text-sm text-stone-600">${esc(n.resumo)}</p>
                 ${n.url ? '<p class="mt-3 text-sm font-semibold underline">Ler a notícia</p>' : ''}
             </div>`;
-        const classe = 'block overflow-hidden rounded-2xl bg-white text-stone-900 shadow-md';
+        // card em coluna: o resumo cresce e o "Ler a notícia" fica sempre rente à base, na mesma altura em todos os cards da linha
+        const classe = 'flex flex-col overflow-hidden rounded-2xl bg-white text-stone-900 shadow-md';
         return n.url
             ? `<a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" class="${classe} hover:shadow-lg ${FOCO}">${conteudo}</a>`
             : `<article class="${classe}">${conteudo}</article>`;
@@ -46,10 +51,21 @@
     function desenharNoticias() {
         const secao = document.getElementById('noticias');
         if (!secao) return;
-        const sorteadas = embaralhar(NOTICIAS).slice(0, QUANTIDADE_NOTICIAS);
+        const chave = (n) => (n.data || '').padEnd(10, '0');                 // "2026-10" vira "2026-10-00"
+        const ordem = [...NOTICIAS].sort((a, b) => chave(b).localeCompare(chave(a)));
+        let mostradas = POR_PAGINA;
         secao.innerHTML = `
             <h2 class="mb-4 text-3xl font-bold">Notícias</h2>
-            <div class="grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-4">${sorteadas.map(cardNoticia).join('')}</div>`;
+            <div class="grid grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-4"></div>
+            <button type="button" class="btn-mais ${FOCO}">Ver mais notícias</button>`;
+        const grade = secao.querySelector('div');
+        const botao = secao.querySelector('button');
+        const desenhar = () => {
+            grade.innerHTML = ordem.slice(0, mostradas).map(cardNoticia).join('');
+            botao.classList.toggle('hidden', mostradas >= ordem.length);
+        };
+        botao.addEventListener('click', () => { mostradas += POR_PAGINA; desenhar(); });
+        desenhar();
     }
 
     // ---------- Sites (carrossel de um site por vez, em loop) ----------

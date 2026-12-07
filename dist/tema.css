@@ -280,3 +280,8 @@ html[data-contraste="alto"] .hero :is(h1,.hero-sub,.hero-frase){text-shadow:0 2p
 @media (max-width:860px){.mapa-corpo{flex-direction:column;align-items:stretch}.marca{display:none}.cartao-estado{height:auto}.cartao-foto{flex:none;aspect-ratio:16/10}}
 
 html[data-tema-efetivo="escuro"] .nav-item.nav-ativo a{text-shadow:none}
+
+/* ---------- ajustes v15 (cole no FIM do dist/tema.css): notícias com foto e botão "Ver mais" ---------- */
+.credito-foto{position:absolute;left:.4rem;bottom:.4rem;padding:.1rem .45rem;border-radius:.3rem;background:rgb(0 0 0/.6);color:#fff;font-size:.65rem;line-height:1.3}
+.btn-mais{display:block;margin:1.75rem auto 0;padding:.7rem 1.6rem;border-radius:999px;border:1.5px solid var(--linha-forte);background:var(--surface);color:var(--tinta);font-weight:700;cursor:pointer}
+.btn-mais:hover{border-color:var(--destaque)}

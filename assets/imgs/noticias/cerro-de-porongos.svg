@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-hidden="true">
+<defs><pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.6" fill="#000"/></pattern>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0"/></filter></defs>
+<rect width="1200" height="675" fill="#1F5BE0"/><polygon points="0,502 930,-1492 1293,-1278" fill="#1E4394" opacity="0.55"/><polygon points="0,502 1556,-1054 1824,-728" fill="#678FEA" opacity="0.6"/><polygon points="0,502 1994,-428 2135,-30" fill="#1E4394" opacity="0.35"/><polygon points="0,502 2192,310 2188,732" fill="#FFF6D8" opacity="0.18"/><polygon points="0,502 2125,1071 1977,1466" fill="#1E4394" opacity="0.55"/><polygon points="0,502 1802,1764 1528,2085" fill="#678FEA" opacity="0.6"/><polygon points="0,502 1262,2304 895,2512" fill="#1E4394" opacity="0.35"/>
+<circle cx="830" cy="320" r="205" fill="#FFF6D8"/><circle cx="830" cy="320" r="185" fill="none" stroke="#1E4394" stroke-width="5" opacity=".5"/>
+<g transform="translate(740 230) scale(1.8)" fill="#10228A" stroke="#10228A"><path d="M8 40L50 14l42 26z"/><rect x="16" y="46" width="9" height="32"/><rect x="36" y="46" width="9" height="32"/><rect x="55" y="46" width="9" height="32"/><rect x="75" y="46" width="9" height="32"/><rect x="8" y="82" width="84" height="8"/></g>
+<rect y="610" width="1200" height="10" fill="#FFF6D8" opacity=".85"/><rect y="630" width="1200" height="5" fill="#FFF6D8" opacity=".5"/>
+<rect width="1200" height="675" fill="url(#s)" opacity=".12"/><rect width="1200" height="675" filter="url(#g)" opacity=".14"/></svg>
